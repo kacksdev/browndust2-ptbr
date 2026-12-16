@@ -9,6 +9,8 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="..\..\src\BD2PTBR.Plugin\BD2PTBR\PlaceholderValidator.cs" Link="PlaceholderValidator.cs" />
+    <Compile Include="..\..\src\BD2PTBR.Plugin\BD2PTBR\TranslationRecord.cs" Link="TranslationRecord.cs" />
+    <Compile Include="..\..\src\BD2PTBR.Plugin\BD2PTBR\CatalogEntryValidation.cs" Link="CatalogEntryValidation.cs" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
   </ItemGroup>
 </Project>

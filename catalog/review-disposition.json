@@ -1,0 +1,3128 @@
+{
+  "schema": "bd2-editorial-disposition/1",
+  "states": {
+    "accepted": 27794,
+    "needs_context": 442,
+    "protected_policy": 449,
+    "revised": 242752
+  },
+  "total_keys": 271437,
+  "linguistic_completed": 270546,
+  "remaining_context": 442,
+  "literal_not_used": 404,
+  "other_context": 38,
+  "categories": {
+    "unclosed_source_colour": 1,
+    "mechanic_or_reward_conflict": 16,
+    "runtime_format_arguments": 4,
+    "literal_not_used_unconfirmed_activation": 404,
+    "historical_date_conflict": 1,
+    "unidentified_name_or_art": 2,
+    "corrupted_english_possessive": 3,
+    "narrative_variant_or_activation": 4,
+    "quest_variant_or_activation": 1,
+    "provisional_test_quest": 6
+  },
+  "protected_targets_unchanged": 449,
+  "reservations": 0,
+  "editorially_complete": false,
+  "all_remaining_keys_accounted_for": true,
+  "new_source_claims": false,
+  "all_remaining_entries_unreachable_claimed": false,
+  "entries": [
+    {
+      "key": "common|LocalTextTable|10043",
+      "source_hash": "c88ef009b271c21a8d9dc83e92058372b80b220feb84e4662eb9289874c50937",
+      "target_hash": "0898527cbe957fafc63af3eae8d954a253b17f4e29095edee52027c124d9743f",
+      "category": "unclosed_source_colour",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|12069",
+      "source_hash": "32cd5c5392ddc4020cf3febdcc78190d6a87c597e4cd67d2eb891074de6dad81",
+      "target_hash": "c8afdd098c53a79ff5d5d85dbbd259c2fff99d339713a148b7e86b51a1e095a4",
+      "category": "mechanic_or_reward_conflict",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|125671",
+      "source_hash": "332e77a4c28b84e65707f3d71457dc7e6cb85c88b51ab63f8d63257a46549f8d",
+      "target_hash": "35bc44cd47e742cb3cffb474704d2995b0017e06bcfd840f36ea07eb46c875f9",
+      "category": "runtime_format_arguments",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|125696",
+      "source_hash": "6cb09fe72a3471a776f9dbb8509fa5befe73e878f23dd71be79d24ec90c1b9db",
+      "target_hash": "6cb09fe72a3471a776f9dbb8509fa5befe73e878f23dd71be79d24ec90c1b9db",
+      "category": "runtime_format_arguments",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|125697",
+      "source_hash": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+      "target_hash": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+      "category": "runtime_format_arguments",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|1300054",
+      "source_hash": "4909afe4dbb02de2781b92397f7b65c820dc955cb32d58bae865c5573ba6c3ec",
+      "target_hash": "bc2401eaae7a3b61f2272859f3ae9dbec6ffd6f1d55772259fd1a29c9adb298f",
+      "category": "mechanic_or_reward_conflict",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|1400060",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|1400061",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|1400062",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|1400063",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|1400064",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|231009",
+      "source_hash": "640206b7c7b8e6fd7b5f19ed910191c293a6ca0a1cc584c6a066bb0c2bab1146",
+      "target_hash": "529f9ca8429e881055a627706e2c1c20b60e130100c4233d75fbe891cc40f905",
+      "category": "mechanic_or_reward_conflict",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|232009",
+      "source_hash": "5e22c156438b5ead593aa9ad4f79dfb1730f01d69e4f8570654cfa38499de6b7",
+      "target_hash": "a06e1326901c33b1a8f94919f3765a3f130def0893833884dd834099c62b302b",
+      "category": "mechanic_or_reward_conflict",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|232010",
+      "source_hash": "7aec0a8ed6a0593c37a23f8fb957daf90f7714b4feaf1e6a42ca458fcc247b18",
+      "target_hash": "97b038026e9c8d8d751350ed08f553593133ba61ca0663b485a21b1683c9d232",
+      "category": "mechanic_or_reward_conflict",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|232012",
+      "source_hash": "b4392c867411140426b1afcc477e7db38db9fd995e4eb158046b06b81ab3f5f7",
+      "target_hash": "7d03c93bf78d2f05ca26fa5f8bf025016f1dded8607f659ad81af22af331ef93",
+      "category": "mechanic_or_reward_conflict",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|260049",
+      "source_hash": "6319245c544d951c413f4d8b73216e41a72ac5f8badd6ffd6ecb077b2bd920d9",
+      "target_hash": "fe43685e738cf30651d4ced5e1e031f04566ff650bfdfdd17ce7cf34a09a2c76",
+      "category": "mechanic_or_reward_conflict",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|260052",
+      "source_hash": "529dccd6be62376d7696a96d04901f759070fab5c0f6a88c5a5ae1a1b19eb19e",
+      "target_hash": "06a07181a22ae4e29510489285a50e4bbdd0c792c384e0a947c296eb3b247073",
+      "category": "mechanic_or_reward_conflict",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|27141",
+      "source_hash": "84408a06945c65a259902a29dd70b07617ac35fbee85b907c707af7cbbf2e156",
+      "target_hash": "fdf65b4af1e2e2500876eb3e68946309cf51345be00f4fb2aef901a451220f34",
+      "category": "mechanic_or_reward_conflict",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|27142",
+      "source_hash": "84408a06945c65a259902a29dd70b07617ac35fbee85b907c707af7cbbf2e156",
+      "target_hash": "fdf65b4af1e2e2500876eb3e68946309cf51345be00f4fb2aef901a451220f34",
+      "category": "mechanic_or_reward_conflict",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|27143",
+      "source_hash": "84408a06945c65a259902a29dd70b07617ac35fbee85b907c707af7cbbf2e156",
+      "target_hash": "fdf65b4af1e2e2500876eb3e68946309cf51345be00f4fb2aef901a451220f34",
+      "category": "mechanic_or_reward_conflict",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|27144",
+      "source_hash": "84408a06945c65a259902a29dd70b07617ac35fbee85b907c707af7cbbf2e156",
+      "target_hash": "fdf65b4af1e2e2500876eb3e68946309cf51345be00f4fb2aef901a451220f34",
+      "category": "mechanic_or_reward_conflict",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|27145",
+      "source_hash": "84408a06945c65a259902a29dd70b07617ac35fbee85b907c707af7cbbf2e156",
+      "target_hash": "fdf65b4af1e2e2500876eb3e68946309cf51345be00f4fb2aef901a451220f34",
+      "category": "mechanic_or_reward_conflict",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|30033009",
+      "source_hash": "eff996888ca5e42376a515abc95e1234cce96a46f61704acd1a4914fb2e37721",
+      "target_hash": "f0bc5d965712ee3c10c7503f2a70d7a1efc2ef13ca8b4ff5a713fd35d0edf17a",
+      "category": "mechanic_or_reward_conflict",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|30064004",
+      "source_hash": "9440b19269f6d1828c007875bb5f25737a887ba4fb87601421e89cd3c7b94729",
+      "target_hash": "9cce31db0bcbcc3c266df72fae571db6f458e0785d7780efdbda1c80b97a4a38",
+      "category": "mechanic_or_reward_conflict",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|3200",
+      "source_hash": "51eed97145d081ac380bd58e9df3f2d2f89a5c84125d5a57af7898ae65f019de",
+      "target_hash": "c48ca367cb8b5a67a8a576e256ce9e4c2109adaf0816597af93570d58e202cce",
+      "category": "historical_date_conflict",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|33610",
+      "source_hash": "1d222ff7fe19cbca9badcd39f55009d43ba28759f72f1f2ffb9c81c992879b18",
+      "target_hash": "af776b8b7478e8c0d38e34250e9e035c3ff98bc4ab2c4e775f29ae60929af1f2",
+      "category": "mechanic_or_reward_conflict",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|37023",
+      "source_hash": "702181cb064f12d35f8fa33ea6508e164008742e818f0a802dc6bef5abece85c",
+      "target_hash": "4f0a1e77a3e2b7a6e20dfeffe82cb4c2755ef87c6c02827132e5c5298fee1c19",
+      "category": "unidentified_name_or_art",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|800828",
+      "source_hash": "46538522be860ce7164d2dd9fe7753ee312e9a2fadf76809f6d05aa189737a80",
+      "target_hash": "71c18c003ea06f3ffdfd28a0b633567b47481100139ba4ba7ac39a7e492852c4",
+      "category": "corrupted_english_possessive",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|800829",
+      "source_hash": "8fbd8db88178d5196b6f47154b872d63125639ed0222780a81444354ad592940",
+      "target_hash": "e7a65ee0df7244b054c6867321c8832cf6abc805c9cb3e799c6b87c4a20e2203",
+      "category": "corrupted_english_possessive",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|800832",
+      "source_hash": "18cd5e8c598e1a4c6cf4b879070fe23fe147ccce4ac954b585b7754081f41630",
+      "target_hash": "a755edcc9da8488ea41abf7d9867a9b3c840f90a17882c76c5d431c5a0361e67",
+      "category": "corrupted_english_possessive",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|LocalTextTable|8909",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|NameTextTable|2002002",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|NameTextTable|2002003",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|NameTextTable|2002004",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|NameTextTable|2002005",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|NameTextTable|2002006",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|NameTextTable|2002007",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|NameTextTable|2002008",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|NameTextTable|2002009",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|NameTextTable|600375",
+      "source_hash": "8e61ae716fb79b4ee413aa645fe799ae8827a2a8fb98902759f49cde5356fc4b",
+      "target_hash": "e7840294a9578a79fc80b1e118166fa3e871ece75ffcc771b9f1adbc40fc4ad3",
+      "category": "unidentified_name_or_art",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "common|StoryTextTable|679021006",
+      "source_hash": "1569801ebba88c0ac6a6dd66d0cf062bf593a687a32bd8cf90f13a565e635046",
+      "target_hash": "fa0206bed3f72bb9263715bcce8bcf375e2fa3f8cb4e19d1446a5be5b5fb46a1",
+      "category": "narrative_variant_or_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack10001|QuestTextTable|786",
+      "source_hash": "879e4735c634ee6ef083ca356cae26d06200a95f11382b6950fe70e6bb51a32f",
+      "target_hash": "0a48882c31895079e2a0f95c8976289b8a91c5487217702cb67b4b50d2e7587a",
+      "category": "quest_variant_or_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack1001|StoryTextTable|45011506",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack1001|StoryTextTable|981001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack1001|StoryTextTable|991001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack1003|StoryTextTable|30202707",
+      "source_hash": "41f21c47b9177938f674c708ddfa4ef672ffae33d8631fc7342e6d33c1aa5c20",
+      "target_hash": "4091a4fd42f227b1eb50b2f9eb47655c7c789eca559510d18e894282cf09a74f",
+      "category": "narrative_variant_or_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack1003|StoryTextTable|30202708",
+      "source_hash": "5f54e25dfacb6d40919df498eb9b4f252272564f268d38e55b03bdbc8367f6b7",
+      "target_hash": "2d0be3d918d2edb309c41422a9e4a858926fb1b45413aeaeff2d4c9ac8de2bea",
+      "category": "narrative_variant_or_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack1003|StoryTextTable|981001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack1003|StoryTextTable|991001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack1004|StoryTextTable|330220",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack1004|StoryTextTable|330221",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack1004|StoryTextTable|330222",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack1004|StoryTextTable|330223",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack1004|StoryTextTable|339230",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack1004|StoryTextTable|981001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack1004|StoryTextTable|98300001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack1004|StoryTextTable|991001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack1004|StoryTextTable|99300001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack10|QuestTextTable|786",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack10|QuestTextTable|788",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack10|QuestTextTable|789",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack10|QuestTextTable|790",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack10|QuestTextTable|791",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack10|QuestTextTable|792",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack10|QuestTextTable|793",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack10|StoryTextTable|23010091",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack10|StoryTextTable|45011506",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack10|StoryTextTable|45100360",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack10|StoryTextTable|98300001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack10|StoryTextTable|99300001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack11008|QuestTextTable|60085000",
+      "source_hash": "c7cec5c128cd1ce9166a124982c963bc7ba94a96fc6716053765970833b01c71",
+      "target_hash": "d47cb4c40bd43087b43dc9644f8a5664411759e2bf3d73e9c94ca6d74bc8c573",
+      "category": "provisional_test_quest",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack11009|QuestTextTable|60085000",
+      "source_hash": "78d8f17aeb228ac19d808f2d23b17020b08df35b7e39ccdfd536b258aecf9bac",
+      "target_hash": "b44cb4a7f9b404cc504b70982224a8832195c69269f81167bf4f12807282c15d",
+      "category": "provisional_test_quest",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack11010|QuestTextTable|60085000",
+      "source_hash": "78d8f17aeb228ac19d808f2d23b17020b08df35b7e39ccdfd536b258aecf9bac",
+      "target_hash": "bda5903cbf4785f28aadf9bc59ee71f8aaee9a29cc65f3e6290e2ab3ba2cdb8d",
+      "category": "provisional_test_quest",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack11011|QuestTextTable|60085000",
+      "source_hash": "78d8f17aeb228ac19d808f2d23b17020b08df35b7e39ccdfd536b258aecf9bac",
+      "target_hash": "bda5903cbf4785f28aadf9bc59ee71f8aaee9a29cc65f3e6290e2ab3ba2cdb8d",
+      "category": "provisional_test_quest",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack11012|QuestTextTable|60085000",
+      "source_hash": "78d8f17aeb228ac19d808f2d23b17020b08df35b7e39ccdfd536b258aecf9bac",
+      "target_hash": null,
+      "category": "provisional_test_quest",
+      "disposition": "approved_original_pending_no_invented_translation"
+    },
+    {
+      "key": "pack12010|QuestTextTable|60085000",
+      "source_hash": "78d8f17aeb228ac19d808f2d23b17020b08df35b7e39ccdfd536b258aecf9bac",
+      "target_hash": "bda5903cbf4785f28aadf9bc59ee71f8aaee9a29cc65f3e6290e2ab3ba2cdb8d",
+      "category": "provisional_test_quest",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack1|StoryTextTable|11005",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack1|StoryTextTable|11006",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack1|StoryTextTable|12005",
+      "source_hash": "40c1947c4e86de06f9aa097660cb1c9d0f72a7f4e92b4d86fe1bdfbddfc8bedc",
+      "target_hash": "baf7df9c12418d9eca2487d9f11c28ab34d301f28422f445594fe627995ef882",
+      "category": "narrative_variant_or_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack1|StoryTextTable|30707",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack2|StoryTextTable|23010091",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack2|StoryTextTable|45011506",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack2|StoryTextTable|981001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack2|StoryTextTable|98300001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack2|StoryTextTable|991001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack2|StoryTextTable|99300001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|23010091",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001006",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001009",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001010",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001015",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001016",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001017",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001018",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001019",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001020",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001023",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001030",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001032",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001040",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001065",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001072",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001112",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001113",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001114",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001115",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001116",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001117",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001118",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001119",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001120",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001121",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001153",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001155",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001199",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001231",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001232",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001233",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001234",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001235",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001236",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001237",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001253",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001254",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001255",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001293",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001294",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001295",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001311",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001312",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001323",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001334",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001335",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001336",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|35001337",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|981001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|98300001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|991001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3001|StoryTextTable|99300001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3002|StoryTextTable|23010091",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3002|StoryTextTable|45011506",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3002|StoryTextTable|981001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3002|StoryTextTable|98300001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3002|StoryTextTable|991001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3002|StoryTextTable|99300001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3003|StoryTextTable|100000211",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3003|StoryTextTable|100000212",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3003|StoryTextTable|100000213",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3003|StoryTextTable|30031031",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3003|StoryTextTable|30031051",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3003|StoryTextTable|981001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3003|StoryTextTable|991001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3009|LocalTextTable|2001",
+      "source_hash": "ef3858fbd2f8a3fbbf387e6de362b8644a39172cec520a56140cda57fc451bd8",
+      "target_hash": "627f343ca5233d56f45d10760bf8c81ecd152ccf0968410ac40b731cc4393d41",
+      "category": "runtime_format_arguments",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3|StoryTextTable|60003003",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3|StoryTextTable|60003016",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3|StoryTextTable|60003019",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack3|StoryTextTable|60003027",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|210686",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|210687",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|210688",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|23010091",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45011506",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100201",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100202",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100203",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100211",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100212",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100213",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100214",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100215",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100216",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100217",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100221",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100222",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100223",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100224",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100225",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100226",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100227",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100228",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100229",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100230",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100231",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100241",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100242",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100243",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100244",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100245",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100246",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100247",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100248",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100301",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100302",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100303",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100311",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100312",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100313",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100314",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100315",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100316",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100317",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100318",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100319",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100320",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100321",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100322",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100323",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100331",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100332",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100333",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100334",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100335",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100336",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100337",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100338",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100339",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100340",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100341",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100342",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100351",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100352",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100353",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100354",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100355",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100356",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100357",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100358",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100359",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|45100360",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|981001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|98300001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|991001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack4|StoryTextTable|99300001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|23010091",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45011506",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100002",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100003",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100011",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100012",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100013",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100014",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100021",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100022",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100023",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100024",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100025",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100026",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100027",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100028",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100029",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100031",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100032",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100033",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100034",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100035",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100036",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100037",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100101",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100102",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100103",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100111",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100112",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100113",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100114",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100115",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100116",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100117",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100118",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100119",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100120",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100121",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100122",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100123",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100124",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100125",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100126",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100127",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100128",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100131",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100132",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100133",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100134",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100135",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100136",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100137",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100138",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100139",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100140",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|45100141",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|981001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|98300001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|991001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack5|StoryTextTable|99300001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|QuestTextTable|786",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|QuestTextTable|788",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|QuestTextTable|789",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|QuestTextTable|790",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|QuestTextTable|791",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|QuestTextTable|792",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|QuestTextTable|793",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|23010091",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45011506",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100002",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100003",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100011",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100012",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100013",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100014",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100021",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100022",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100023",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100024",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100025",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100026",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100027",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100028",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100029",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100031",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100032",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100033",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100034",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100035",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100036",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100037",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100101",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100102",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100103",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100111",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100112",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100113",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100114",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100115",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100116",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100117",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100118",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100119",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100120",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100121",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100122",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100123",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100124",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100125",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100126",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100127",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100128",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100131",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100132",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100133",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100134",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100135",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100136",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100137",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100138",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100139",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100140",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100141",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100201",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100202",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100203",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100211",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100212",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100213",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100214",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100215",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100216",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100217",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100221",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100222",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100223",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100224",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100225",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100226",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100227",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100228",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100229",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100230",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100231",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100241",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100242",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100243",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100244",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100245",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100246",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100247",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100248",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100301",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100302",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100303",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100311",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100312",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100313",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100314",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100315",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100316",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100317",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100318",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100319",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100320",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100321",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100322",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100323",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100331",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100332",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100333",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100334",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100335",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100336",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100337",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100338",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100339",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100340",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100341",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100342",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100351",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100352",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100353",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100354",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100355",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100356",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100357",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100358",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100359",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|45100360",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|981001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|98300001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|991001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack6|StoryTextTable|99300001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack9|QuestTextTable|10035",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack9|QuestTextTable|786",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack9|QuestTextTable|788",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack9|QuestTextTable|789",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack9|QuestTextTable|790",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack9|QuestTextTable|791",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack9|QuestTextTable|792",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack9|QuestTextTable|793",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack9|StoryTextTable|45011506",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack9|StoryTextTable|981001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack9|StoryTextTable|98300001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack9|StoryTextTable|991001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    },
+    {
+      "key": "pack9|StoryTextTable|99300001",
+      "source_hash": "8ec1d8a867a1706cb2e85b58ac2a846375d2249e9370e6ac72fe62cec44101ce",
+      "target_hash": "a9714f22a56093fe90d46579f2bf3e88a622df6708083831219e92421662f55d",
+      "category": "literal_not_used_unconfirmed_activation",
+      "disposition": "preserve_current_target_and_needs_context"
+    }
+  ]
+}

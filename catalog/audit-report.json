@@ -1,27 +1,20 @@
 {
   "schemaVersion": 1,
-  "modVersion": "0.3.0",
-  "effectiveEntries": 265270,
+  "modVersion": "0.4.0",
+  "effectiveEntries": 271437,
   "statuses": {
-    "codex_complete_source_clause_templates": 2286,
-    "codex_direct_source_compared": 11706,
-    "codex_prior_authored_reuse": 980,
-    "codex_source_compared_editorial": 29597,
-    "codex_source_supported_correction": 20,
-    "codex_source_supported_label_alignment": 1,
-    "draft": 71,
-    "machine": 197571,
-    "protected_music_original": 7,
-    "protected_original": 34,
-    "reviewed": 22989,
-    "safety-repaired": 8
+    "machine": 441,
+    "original_pending": 1,
+    "protected_original": 449,
+    "reviewed": 270546
   },
-  "protectedMusicKeys": 430,
+  "protectedMusicKeys": 449,
   "duplicateKeys": 0,
   "invalidRecords": 0,
   "unicodeFailures": 0,
   "hashFailures": 0,
+  "retainedOriginalPending": 1,
   "ready": true,
   "semanticReview": "Not certified by this structural audit",
-  "runtimeMarkers": "Validated separately by RuntimeCatalogAudit using PlaceholderValidator.cs"
+  "runtimeMarkers": "Source content and refusal gates checked by CatalogSourceAudit; physical runtime proof is separate"
 }

@@ -2,6 +2,10 @@
 
 As notas detalhadas de cada versão pública ficam na respectiva Release do GitHub. Este arquivo conserva os marcos principais.
 
+## 0.4.0: revisão editorial
+
+Revisão editorial de diálogos, interface e descrições; correções de Aceleração, abertura, configurações e contadores de eventos. Pendências de fonte preservadas e documentadas, sem declaração de ausência de erros. Aplicativo 0.3.1 mantido. Veja [notas e validação](docs/releases/0.4.0.md).
+
 ## 0.3.0: catálogo e atualização do aplicativo
 
 7.994 entradas novas ou alteradas, compatibilidade por estruturas da integração em vez de versão exata do catálogo, atualização do próprio aplicativo e nova identidade visual. Inclui testes de recuperação e migração do aplicativo anterior. [Notas e validação](./docs/RELEASE-NOTES-0.3.0.md).

@@ -12,7 +12,9 @@ Versão, cliente testado, resultados e limitações de cada distribuição ficam
 - Atualização do próprio aplicativo separada do catálogo, com executável verificado, backup, reinício e recuperação de falhas.
 - Teste do artefato empacotado e execução real no cliente declarado antes da liberação.
 
-Os relatórios públicos reproduzíveis são [audit-report.json](../catalog/audit-report.json) e [runtime-audit-report.json](../catalog/runtime-audit-report.json). Consulte [Compilação e testes](./COMPILACAO.md).
+Os relatórios públicos reproduzíveis sem arquivos do jogo são [audit-report.json](../catalog/audit-report.json) e [source-audit-report.json](../catalog/source-audit-report.json). A [prova do runtime](../catalog/runtime-audit-report.json) registra a auditoria separada com arquivos físicos do cliente declarado. A CI comprova que a ausência dessa qualificação continua recusando as correções escopadas. Consulte [Compilação e testes](./COMPILACAO.md).
+
+O [inventário editorial](../catalog/review-disposition.json) conserva as pendências por chave e seus hashes. Conteúdo não utilizado e divergências entre fontes não são promovidos a revisão concluída por sucesso nos testes técnicos.
 
 ## Limites
 

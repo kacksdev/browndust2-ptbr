@@ -7,21 +7,17 @@ using Newtonsoft.Json;
 
 namespace BD2PTBR.RuntimeCatalogAudit;
 
-internal sealed class AuditRecord
-{
-	public string Key { get; set; }
-
-	public string Source { get; set; }
-
-	public string Translation { get; set; }
-}
-
 internal static class Program
 {
 	private const int ExpectedEffectiveRecords = 223731;
 
 	private static int Main(string[] args)
 	{
+		if (args.Length > 4 || args.Length == 3)
+		{
+			Console.Error.WriteLine("Uso: auditor [catálogo] [quantidade] [pasta de dados do jogo] [pasta persistente]");
+			return 2;
+		}
 		int expectedEffectiveRecords = ExpectedEffectiveRecords;
 		if (args.Length > 1 && (!int.TryParse(args[1], out expectedEffectiveRecords) || expectedEffectiveRecords <= 0))
 		{
@@ -40,6 +36,10 @@ internal static class Program
 		HashSet<string> seen = new HashSet<string>(StringComparer.Ordinal);
 		List<object> failures = new List<object>();
 		int invalidCount = 0;
+		int exactPairsValidated = 0;
+		int retainedOriginalPending = 0;
+		var verifiedBuild = new Lazy<bool>(() => args.Length == 4 &&
+			PlaceholderValidator.VerifyExactBuild(Path.GetFullPath(args[2]), Path.GetFullPath(args[3])));
 		string[] files = Directory.GetFiles(catalogDirectory, "*.jsonl", SearchOption.AllDirectories);
 		Array.Sort(files, StringComparer.OrdinalIgnoreCase);
 		Array.Reverse(files);
@@ -53,14 +53,13 @@ internal static class Program
 				{
 					continue;
 				}
-				AuditRecord record = JsonConvert.DeserializeObject<AuditRecord>(line);
-				bool usableTranslation = record != null && record.Translation != null &&
-					(!string.IsNullOrWhiteSpace(record.Translation) || string.IsNullOrWhiteSpace(record.Source));
-				if (record == null || string.IsNullOrWhiteSpace(record.Key) || !usableTranslation || !seen.Add(record.Key))
+				TranslationRecord record = JsonConvert.DeserializeObject<TranslationRecord>(line);
+				if (record == null || string.IsNullOrWhiteSpace(record.Key) || !CatalogEntryValidation.HasPayload(record) || !seen.Add(record.Key))
 				{
 					continue;
 				}
-				if (!PlaceholderValidator.HasSameTokens(record.Key, record.Source, record.Translation, out string reason))
+				if (!CatalogEntryValidation.TryValidate(record, () => verifiedBuild.Value,
+					out bool exactPair, out bool originalPending, out string reason))
 				{
 					invalidCount++;
 					if (failures.Count < 20)
@@ -74,6 +73,14 @@ internal static class Program
 						});
 					}
 				}
+				else if (exactPair)
+				{
+					exactPairsValidated++;
+				}
+				else if (originalPending)
+				{
+					retainedOriginalPending++;
+				}
 			}
 		}
 
@@ -82,6 +89,10 @@ internal static class Program
 			expectedEffectiveRecords,
 			effectiveRecords = seen.Count,
 			runtimeMarkerFailures = invalidCount,
+			exactPairsValidated,
+			retainedOriginalPending,
+			validatedTranslationEntries = seen.Count - invalidCount - retainedOriginalPending,
+			qualifiedBuild = verifiedBuild.IsValueCreated ? (bool?)verifiedBuild.Value : null,
 			ready = seen.Count == expectedEffectiveRecords && invalidCount == 0,
 			failures
 		};

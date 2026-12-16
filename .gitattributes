@@ -12,3 +12,4 @@
 *.jpg binary
 *.webp binary
 catalog/complete.jsonl -diff
+catalog/complete-*.jsonl -diff

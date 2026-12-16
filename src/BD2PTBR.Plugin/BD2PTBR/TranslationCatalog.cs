@@ -20,6 +20,8 @@ internal sealed class TranslationCatalog
 	private readonly HashSet<string> _translatedOutputs;
 
 	private readonly HashSet<string> _protectedOriginalSources;
+	private readonly HashSet<string> _exactOnly;
+	private readonly HashSet<string> _originalPending;
 
 	private readonly ConcurrentDictionary<string, string> _missing = new ConcurrentDictionary<string, string>(StringComparer.Ordinal);
 
@@ -28,6 +30,7 @@ internal sealed class TranslationCatalog
 	private readonly ManualLogSource _logger;
 
 	public int Count => _translations.Count;
+	public int OriginalPendingCount => _originalPending.Count;
 
 	public int SourceIndexCount => _translationsBySource.Count;
 
@@ -44,6 +47,8 @@ internal sealed class TranslationCatalog
 		{
 			return false;
 		}
+		if (_exactOnly.Contains(key))
+			return string.Equals(record.Source, source, StringComparison.Ordinal);
 		if (string.Equals(NormalizeGameText(record.Source), NormalizeGameText(source), StringComparison.Ordinal))
 		{
 			return true;
@@ -51,17 +56,19 @@ internal sealed class TranslationCatalog
 		return TryApplyRuntimePlaceholder(record.Source, record.Translation, source, "{MASTER_NAME}", out _);
 	}
 
-	private TranslationCatalog(Dictionary<string, TranslationRecord> translations, Dictionary<string, string> translationsByTableAndSource, Dictionary<string, string> translationsBySource, HashSet<string> translatedOutputs, HashSet<string> protectedOriginalSources, ManualLogSource logger)
+	private TranslationCatalog(Dictionary<string, TranslationRecord> translations, Dictionary<string, string> translationsByTableAndSource, Dictionary<string, string> translationsBySource, HashSet<string> translatedOutputs, HashSet<string> protectedOriginalSources, ManualLogSource logger, HashSet<string> exactOnly = null, HashSet<string> originalPending = null)
 	{
 		_translations = translations;
 		_translationsByTableAndSource = translationsByTableAndSource;
 		_translationsBySource = translationsBySource;
 		_translatedOutputs = translatedOutputs;
 		_protectedOriginalSources = protectedOriginalSources;
+		_exactOnly = exactOnly ?? new HashSet<string>(StringComparer.Ordinal);
+		_originalPending = originalPending ?? new HashSet<string>(StringComparer.Ordinal);
 		_logger = logger;
 	}
 
-	public static TranslationCatalog Load(string directory, ManualLogSource logger)
+	public static TranslationCatalog Load(string directory, ManualLogSource logger, Func<bool> confirmExactBuild = null)
 	{
 		Dictionary<string, TranslationRecord> dictionary = new Dictionary<string, TranslationRecord>(StringComparer.Ordinal);
 		if (!Directory.Exists(directory))
@@ -82,7 +89,7 @@ internal sealed class TranslationCatalog
 				try
 				{
 					TranslationRecord translationRecord = JsonConvert.DeserializeObject<TranslationRecord>(item2);
-					if (translationRecord != null && !string.IsNullOrWhiteSpace(translationRecord.Key) && IsUsableTranslation(translationRecord))
+					if (translationRecord != null && !string.IsNullOrWhiteSpace(translationRecord.Key) && CatalogEntryValidation.HasPayload(translationRecord))
 					{
 						dictionary[translationRecord.Key] = translationRecord;
 					}
@@ -93,26 +100,34 @@ internal sealed class TranslationCatalog
 				}
 			}
 		}
+		var exactOnly = new HashSet<string>(StringComparer.Ordinal);
+		var originalPending = new HashSet<string>(StringComparer.Ordinal);
+		var verified = new Lazy<bool>(() => confirmExactBuild != null && confirmExactBuild());
 		foreach (KeyValuePair<string, TranslationRecord> item in dictionary.ToArray())
 		{
 			TranslationRecord record = item.Value;
-			if (!PlaceholderValidator.HasSameTokens(item.Key, record.Source, record.Translation, out var reason))
+			if (!CatalogEntryValidation.TryValidate(record, () => verified.Value, out var exactPair, out var retainOriginal, out var reason))
 			{
-				logger.LogWarning("Tradução ignorada por alterar marcadores em " + item.Key + ": " + reason);
+				logger.LogWarning("Entrada ignorada por falhar na validação em " + item.Key + ": " + reason);
 				dictionary.Remove(item.Key);
 			}
+			else if (exactPair)
+			{
+				exactOnly.Add(item.Key);
+			}
+			else if (retainOriginal)
+			{
+				exactOnly.Add(item.Key);
+				originalPending.Add(item.Key);
+			}
 		}
-		Dictionary<string, string> translationsByTableAndSource = BuildTableAndSourceIndex(dictionary.Values);
-		Dictionary<string, string> translationsBySource = BuildSourceIndex(dictionary.Values);
-		HashSet<string> translatedOutputs = BuildTranslatedOutputIndex(dictionary.Values);
-		HashSet<string> protectedOriginalSources = BuildProtectedOriginalSourceIndex(dictionary.Values);
-		return new TranslationCatalog(dictionary, translationsByTableAndSource, translationsBySource, translatedOutputs, protectedOriginalSources, logger);
-	}
-
-	private static bool IsUsableTranslation(TranslationRecord record)
-	{
-		return record.Translation != null &&
-			(!string.IsNullOrWhiteSpace(record.Translation) || string.IsNullOrWhiteSpace(record.Source));
+		var candidatesForFallback = dictionary.Where(x => !exactOnly.Contains(x.Key)).Select(x => x.Value);
+		Dictionary<string, string> translationsByTableAndSource = BuildTableAndSourceIndex(candidatesForFallback);
+		Dictionary<string, string> translationsBySource = BuildSourceIndex(candidatesForFallback);
+		var targetEntries = dictionary.Where(x => !originalPending.Contains(x.Key)).Select(x => x.Value);
+		HashSet<string> translatedOutputs = BuildTranslatedOutputIndex(targetEntries);
+		HashSet<string> protectedOriginalSources = BuildProtectedOriginalSourceIndex(targetEntries);
+		return new TranslationCatalog(dictionary, translationsByTableAndSource, translationsBySource, translatedOutputs, protectedOriginalSources, logger, exactOnly, originalPending);
 	}
 
 	public bool TryTranslate(string key, string originalResult, out string translation)
@@ -121,6 +136,16 @@ internal sealed class TranslationCatalog
 		{
 			translation = null;
 			return false;
+		}
+		if (_exactOnly.Contains(key) && !string.Equals(value.Source, originalResult, StringComparison.Ordinal))
+		{
+			translation = null;
+			return false;
+		}
+		if (_originalPending.Contains(key))
+		{
+			translation = originalResult;
+			return true;
 		}
 		string a = NormalizeGameText(value.Source);
 		string b = NormalizeGameText(originalResult);

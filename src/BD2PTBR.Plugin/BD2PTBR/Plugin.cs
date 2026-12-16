@@ -7,14 +7,14 @@ using UnityEngine;
 
 namespace BD2PTBR;
 
-[BepInPlugin("br.com.bd2ptbr.translation", "Brown Dust 2 PT-BR", "0.3.0")]
+[BepInPlugin("br.com.bd2ptbr.translation", "Brown Dust 2 PT-BR", "0.4.0")]
 public sealed class Plugin : BaseUnityPlugin
 {
 	public const string PluginGuid = "br.com.bd2ptbr.translation";
 
 	public const string PluginName = "Brown Dust 2 PT-BR";
 
-	public const string PluginVersion = "0.3.0";
+	public const string PluginVersion = "0.4.0";
 
 	private const int ExpectedCompleteCatalogEntries = 265270;
 
@@ -35,10 +35,11 @@ public sealed class Plugin : BaseUnityPlugin
 			base.Logger.LogInfo("Tradução desativada pela configuração.");
 			return;
 		}
-		_catalog = TranslationCatalog.Load(configEntry3.Value, base.Logger);
+		_catalog = TranslationCatalog.Load(configEntry3.Value, base.Logger,
+			() => PlaceholderValidator.VerifyExactBuild(Application.dataPath, Application.persistentDataPath));
 		if (_catalog.Count < ExpectedCompleteCatalogEntries)
 		{
-			base.Logger.LogError("Catálogo parcial detectado: " + _catalog.Count + " traduções; esta versão exige ao menos " + ExpectedCompleteCatalogEntries + ". A tradução permanecerá desativada para preservar o cliente original.");
+			base.Logger.LogError("Catálogo parcial detectado: " + _catalog.Count + " entradas; esta versão exige ao menos " + ExpectedCompleteCatalogEntries + ". A tradução permanecerá desativada para preservar o cliente original.");
 			return;
 		}
 		string missingOutputPath = Path.Combine(Paths.ConfigPath, "BD2PTBR", "untranslated-runtime.jsonl");
@@ -52,7 +53,9 @@ public sealed class Plugin : BaseUnityPlugin
 			int num4 = IntroTextPatcher.Install(_harmony, _catalog, configEntry2.Value);
 			int guideSafetyHooks = GuideBookSafetyPatcher.Install(_harmony, base.Logger);
 			int num5 = HardcodedTextPatcher.Install(_harmony, _catalog, configEntry2.Value, base.Logger);
-			base.Logger.LogInfo("Traduções carregadas: " + _catalog.Count + ". Fontes únicas disponíveis para a interface: " + _catalog.SourceIndexCount + ". Títulos musicais protegidos: " + _catalog.ProtectedOriginalSourceCount + ". Métodos centrais interceptados: " + num + ". Método de regiões interceptado: " + num2 + ". Método de habilidades interceptado: " + num3 + ". Método de mensagens iniciais interceptado: " + num4 + ". Métodos visuais seguros interceptados: " + num5 + ". Proteções de paginação do guia: " + guideSafetyHooks + ". Proteções de glifos dinâmicos: " + fontGuardHooks + ".");
+			int titleActivationHooks = TouchStartActivationPatcher.Install(_harmony, _catalog, base.Logger);
+			base.Logger.LogInfo("Ativações textuais escopadas da tela inicial: " + titleActivationHooks + ".");
+			base.Logger.LogInfo("Entradas carregadas: " + _catalog.Count + ". Mantidas no original por pendência explícita: " + _catalog.OriginalPendingCount + ". Fontes únicas disponíveis para a interface: " + _catalog.SourceIndexCount + ". Títulos musicais protegidos: " + _catalog.ProtectedOriginalSourceCount + ". Métodos centrais interceptados: " + num + ". Método de regiões interceptado: " + num2 + ". Método de habilidades interceptado: " + num3 + ". Método de mensagens iniciais interceptado: " + num4 + ". Métodos visuais seguros interceptados: " + num5 + ". Proteções de paginação do guia: " + guideSafetyHooks + ". Proteções de glifos dinâmicos: " + fontGuardHooks + ".");
 			bool essentialCoverageReady = fontGuardHooks == 1 && num > 0 && num5 > 0 && guideSafetyHooks == 1;
 			if (!essentialCoverageReady)
 			{

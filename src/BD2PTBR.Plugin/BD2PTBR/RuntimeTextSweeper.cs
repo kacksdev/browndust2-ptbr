@@ -63,6 +63,7 @@ internal sealed class RuntimeTextSweeper
 			if (_catalog.IsTranslatedOutput(text))
 			{
 				PortugueseFontFallback.EnsureFor(tMP_Text);
+				CompactMenuLabelLayout.EnsureFor(tMP_Text);
 				continue;
 			}
 			if (_catalog.TryTranslateBySource(text, out var translation))
@@ -79,6 +80,7 @@ internal sealed class RuntimeTextSweeper
 			{
 				CaptureMissing("TMP", text);
 			}
+			CompactMenuLabelLayout.EnsureFor(tMP_Text);
 		}
 		Text[] array4 = array2;
 		foreach (Text text2 in array4)

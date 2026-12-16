@@ -8,6 +8,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def original_pending(row):
+    return (row.get('key') == 'pack11012|QuestTextTable|60085000'
+            and row.get('scope') == 'pack11012' and row.get('table') == 'QuestTextTable'
+            and row.get('id') == 60085000 and row.get('source') == 'Strange Request(EN)'
+            and row.get('sourceHash') == '78d8f17aeb228ac19d808f2d23b17020b08df35b7e39ccdfd536b258aecf9bac'
+            and row.get('translation') is None and row.get('status') == 'original_pending'
+            and row.get('applicationMode') == 'keep_original_pending')
+
+
 def main():
     catalog = ROOT / "catalog"
     manifest = json.loads((catalog / "manifest.json").read_text(encoding="utf-8"))
@@ -28,9 +37,12 @@ def main():
             key, source, target = (row.get(name) for name in ("key", "source", "translation"))
             if not isinstance(key, str) or not key.strip() or key in records:
                 raise ValueError(f"Missing or duplicate key: {path.name}:{number}")
-            if not isinstance(source, str) or not isinstance(target, str) or (source.strip() and not target.strip()):
+            retained = original_pending(row)
+            if row.get('applicationMode') and not retained:
+                raise ValueError('Unknown original operation: ' + key)
+            if not isinstance(source, str) or (not retained and (not isinstance(target, str) or (source.strip() and not target.strip()))):
                 raise ValueError("Missing source or translation: " + key)
-            if unicodedata.normalize("NFC", target) != target:
+            if not retained and unicodedata.normalize("NFC", target) != target:
                 raise ValueError("Translation is not NFC: " + key)
             if hashlib.sha256(source.encode("utf-8")).hexdigest() != row["sourceHash"]:
                 raise ValueError("Source identity mismatch: " + key)
@@ -44,14 +56,23 @@ def main():
             and 4000000 <= r["id"] <= 4399999 and r["source"] in music))]
     if len(records) != manifest["expectedEffectiveEntries"]:
         raise ValueError("Effective entry count mismatch")
+    retained = sum(original_pending(r) for r in records.values())
+    if retained != manifest.get('retainedOriginalPending', 0):
+        raise ValueError('Original-retention count mismatch')
     if len(protected) != manifest["protectedMusicKeys"] or any(r["source"] != r["translation"] for r in protected):
         raise ValueError("Protected music identity mismatch")
+    if len(music) != manifest["protectedMusicSources"]:
+        raise ValueError("Protected music source count mismatch")
+    if manifest.get('editoriallyCompletedEntries', statuses['reviewed']) != statuses['reviewed']:
+        raise ValueError('Editorial completion count mismatch')
+    if 'contextPendingEntries' in manifest and statuses['machine'] + retained != manifest['contextPendingEntries']:
+        raise ValueError('Context-pending count mismatch')
     report = dict(schemaVersion=1, modVersion=manifest["modVersion"],
                   effectiveEntries=len(records), statuses=dict(sorted(statuses.items())),
                   protectedMusicKeys=len(protected), duplicateKeys=0, invalidRecords=0,
-                  unicodeFailures=0, hashFailures=0, ready=True,
+                  unicodeFailures=0, hashFailures=0, retainedOriginalPending=retained, ready=True,
                   semanticReview="Not certified by this structural audit",
-                  runtimeMarkers="Validated separately by RuntimeCatalogAudit using PlaceholderValidator.cs")
+                  runtimeMarkers="Source content and refusal gates checked by CatalogSourceAudit; physical runtime proof is separate")
     text = json.dumps(report, ensure_ascii=False, indent=2) + "\n"
     (catalog / "audit-report.json").write_text(text, encoding="utf-8")
     print(text, end="")

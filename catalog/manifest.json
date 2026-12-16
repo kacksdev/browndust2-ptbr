@@ -1,19 +1,61 @@
 {
-  "schemaVersion": 1,
-  "modVersion": "0.3.0",
-  "expectedEffectiveEntries": 265270,
-  "protectedMusicKeys": 430,
-  "protectedMusicSources": 320,
+  "schemaVersion": 2,
+  "modVersion": "0.4.0",
+  "expectedEffectiveEntries": 271437,
+  "protectedMusicKeys": 449,
+  "protectedMusicSources": 334,
+  "registeredExactCorrections": 57,
+  "retainedOriginalPending": 1,
+  "editoriallyCompletedEntries": 270546,
+  "contextPendingEntries": 442,
+  "literalNotUsedPending": 404,
+  "otherContextPending": 38,
   "files": [
     {
-      "file": "complete.jsonl",
-      "bytes": 95323281,
-      "sha256": "ee3592696a1f28252fc846f09c6a09096e05b899addc58f78a49fd0ae77a4c0e"
+      "file": "complete-001.jsonl",
+      "bytes": 33554269,
+      "sha256": "ddf5fca219116bb794b60ea3ddc776fbf90e25aa379a7ce3c90b3b6fe3103ec4"
+    },
+    {
+      "file": "complete-002.jsonl",
+      "bytes": 33554200,
+      "sha256": "b064d6257c8efc22cd9cc4363e4d313077c94ee9137e31f711aea47aed1ebbe5"
+    },
+    {
+      "file": "complete-003.jsonl",
+      "bytes": 33554049,
+      "sha256": "7fa6f04e0331de2ceb4021e586a395bbf7cb522cda3a72466a7fddda97937984"
+    },
+    {
+      "file": "complete-004.jsonl",
+      "bytes": 5097703,
+      "sha256": "e0b321a44f77522bd775bbde26b349477aceaedf8e3a5ba18dc2a0180a090475"
     },
     {
       "file": "hardcoded.jsonl",
-      "bytes": 4333,
-      "sha256": "2b1a2f990d4e171fb54bc8d08ecdf71896f85af3e5abca480bbfce73a4446746"
+      "bytes": 4113,
+      "sha256": "7bca47ceaa71f30964b3280e95e358d3f87b93a973fb522e29e24733bc50a971"
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "file": "complete.jsonl",
+      "parts": [
+        "complete-001.jsonl",
+        "complete-002.jsonl",
+        "complete-003.jsonl",
+        "complete-004.jsonl"
+      ],
+      "bytes": 105760221,
+      "sha256": "763b62891b8738c111f371ed94694954a4c140f483cdf36ca495364fe10863b9"
+    },
+    {
+      "file": "hardcoded.jsonl",
+      "parts": [
+        "hardcoded.jsonl"
+      ],
+      "bytes": 4113,
+      "sha256": "7bca47ceaa71f30964b3280e95e358d3f87b93a973fb522e29e24733bc50a971"
     }
   ]
 }

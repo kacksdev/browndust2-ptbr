@@ -27,4 +27,7 @@ internal sealed class TranslationRecord
 
 	[JsonProperty("status")]
 	public string Status { get; set; }
+
+	[JsonProperty("applicationMode")]
+	public string ApplicationMode { get; set; }
 }

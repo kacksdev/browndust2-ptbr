@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "effectiveRecords": 271437,
+  "exactPairContentsValidated": 57,
+  "unqualifiedExactPairsRefused": 57,
+  "boundPairMutationsRefused": 114,
+  "retainedOriginalPending": 1,
+  "originalOperationMutationsRefused": 9,
+  "physicalBuildVerified": false,
+  "runtimeDeploymentApproved": false,
+  "sourceStructureReady": true
+}

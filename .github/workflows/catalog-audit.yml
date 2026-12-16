@@ -26,15 +26,29 @@ jobs:
           dotnet-version: "8.0.x"
       - name: Auditar estrutura e identidade do catálogo
         run: python tools/audit_public_catalog.py
-      - name: Compilar auditor de marcadores do runtime
+      - name: Compilar auditor do conteúdo publicado
+        run: dotnet build tools/CatalogSourceAudit -c Release --nologo
+      - name: Conferir conteúdo e recusa sem cliente qualificado
+        run: dotnet run --no-build --project tools/CatalogSourceAudit -c Release -- catalog > catalog/source-audit-report.json
+      - name: Reconstruir catálogo de distribuição sem mudar bytes
+        run: python tools/materialize_catalog.py --output work/ci-catalog
+      - name: Testar recusas da reconstrução
+        run: python -m unittest discover -s tools -p test_materialize_catalog.py
+      - name: Compilar auditor do runtime
         run: dotnet build tools/RuntimeCatalogAudit -c Release --nologo
-      - name: Auditar marcadores
+      - name: Confirmar recusa do runtime sem prova física
         shell: bash
         run: |
           count=$(python -c 'import json; print(json.load(open("catalog/manifest.json"))["expectedEffectiveEntries"])')
-          dotnet tools/RuntimeCatalogAudit/bin/Release/net8.0/BD2PTBR.RuntimeCatalogAudit.dll catalog "$count" > catalog/runtime-audit-report.json
+          if dotnet tools/RuntimeCatalogAudit/bin/Release/net8.0/BD2PTBR.RuntimeCatalogAudit.dll catalog "$count" > work/runtime-unqualified.json; then
+            echo "O runtime aceitou correções sem cliente qualificado"
+            exit 1
+          fi
+          python -c 'import json; r=json.load(open("work/runtime-unqualified.json")); assert r["qualifiedBuild"] is False and r["ready"] is False and r["runtimeMarkerFailures"] == 57'
+      - name: Conferir layout escopado
+        run: dotnet run --project tools/MenuLayoutTests -c Release
       - name: Confirmar relatórios reproduzíveis
-        run: git diff --exit-code -- catalog/audit-report.json catalog/runtime-audit-report.json
+        run: git diff --exit-code -- catalog/audit-report.json catalog/source-audit-report.json
 
   updater:
     name: Atualizador Windows

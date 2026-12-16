@@ -21,6 +21,8 @@ internal static class HardcodedTextPatcher
 
 	private static int _hookEntered;
 
+	private static readonly HashSet<int> CompactLabelsObserved = new HashSet<int>();
+
 	private const int MatchLogLimit = 20;
 
 	public static int Install(Harmony harmony, TranslationCatalog catalog, bool captureMissing, ManualLogSource logger)
@@ -29,10 +31,11 @@ internal static class HardcodedTextPatcher
 		_logger = logger;
 		_hookEntered = 0;
 		HarmonyMethod prefix = new HarmonyMethod(typeof(HardcodedTextPatcher).GetMethod("Prefix", BindingFlags.Static | BindingFlags.NonPublic));
+		HarmonyMethod postfix = new HarmonyMethod(typeof(HardcodedTextPatcher).GetMethod(nameof(Postfix), BindingFlags.Static | BindingFlags.NonPublic));
 		int num = 0;
 		foreach (MethodInfo item in FindTargets())
 		{
-			harmony.Patch(item, prefix);
+			harmony.Patch(item, prefix, postfix);
 			num++;
 		}
 		return num;
@@ -140,6 +143,26 @@ internal static class HardcodedTextPatcher
 				_loggedMatches++;
 				_logger.LogInfo("Substituição visual confirmada [" + _matchedCount + "]: " + Abbreviate(text) + " => " + Abbreviate(translation));
 			}
+		}
+	}
+
+	private static void Postfix(object __instance)
+	{
+		if (_catalog == null || TranslationExecutionGuard.IsVisualTranslationSuppressed)
+		{
+			return;
+		}
+		TMP_Text text = __instance as TMP_Text;
+		CompactMenuLabelLayout.EnsureFor(text);
+		if (text != null && _logger != null && CompactLabelsObserved.Count < 4 &&
+			(string.Equals(text.text, "Coleta diária", StringComparison.Ordinal) ||
+			 string.Equals(text.text, "Coleta\ndiária", StringComparison.Ordinal)) &&
+			text.rectTransform != null && CompactLabelsObserved.Add(text.GetInstanceID()))
+		{
+			var rect = text.rectTransform.rect;
+			_logger.LogInfo("[PTBR-LAYOUT] Coleta diária: largura=" + rect.width +
+				", altura=" + rect.height + ", fonte=" + text.fontSize +
+				", quebra=" + text.enableWordWrapping + ".");
 		}
 	}
 
