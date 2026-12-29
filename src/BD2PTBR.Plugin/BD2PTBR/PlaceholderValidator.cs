@@ -185,10 +185,14 @@ internal static class PlaceholderValidator
             var package = System.IO.Directory.GetFiles(System.IO.Path.GetDirectoryName(gameData), "*.tied.dat")
                 .Select(System.IO.Path.GetFileName).OrderBy(x => x, StringComparer.Ordinal).LastOrDefault();
             var tables = System.IO.Path.Combine(persistent, "Data", "t");
-            if (package != "20261203001.tied.dat"
-                || HashFile(System.IO.Path.Combine(gameData, "Managed", "Assembly-CSharp.dll")) != "1f4c8dde23cdb1f2492a47c16bf81d58e65dc8d485aa8123e579545d659be361")
+            string assembly = HashFile(System.IO.Path.Combine(gameData, "Managed", "Assembly-CSharp.dll"));
+            bool historical = package == "20261203001.tied.dat"
+                && assembly == "1f4c8dde23cdb1f2492a47c16bf81d58e65dc8d485aa8123e579545d659be361";
+            bool current = package == "20261217000.tied.dat"
+                && assembly == "a7041e00131cbb213ead8193d9fddff15a5b79e7b2bccb4c16588fc9e481c9ba";
+            if (!historical && !current)
                 return false;
-            return IsQualifiedDataPair(
+            return IsQualifiedBuildProfile(assembly, package,
                 HashFile(System.IO.Path.Combine(tables, ".gamedata_filelist")),
                 HashFile(System.IO.Path.Combine(tables, "9F251C63BC72551C681EE75D328FA090D56E444B")));
         }
@@ -196,6 +200,19 @@ internal static class PlaceholderValidator
         {
             return false;
         }
+    }
+
+    internal static bool IsQualifiedBuildProfile(string assembly, string package, string indexHash, string tableHash)
+    {
+        if (assembly == "1f4c8dde23cdb1f2492a47c16bf81d58e65dc8d485aa8123e579545d659be361"
+            && package == "20261203001.tied.dat")
+            return IsQualifiedDataPair(indexHash, tableHash);
+        // Exact current tuple, qualified from complete unchanged rows/schemas for
+        // fifty pairs. Seven new-source candidates remain outside this policy.
+        return assembly == "a7041e00131cbb213ead8193d9fddff15a5b79e7b2bccb4c16588fc9e481c9ba"
+            && package == "20261217000.tied.dat"
+            && indexHash == "b9f5becb8339dcc16533a341a1e08054cb3fbe5ed4bd3bbd45ca8cea38b592d4"
+            && tableHash == "123bd99a5cf214c87862fa063e823be860f88931f5902c0852f38fd1a236a83b";
     }
 
     internal static bool IsQualifiedDataPair(string indexHash, string tableHash)

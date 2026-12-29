@@ -1,5 +1,13 @@
 # Componentes de terceiros
 
+O launcher Android utiliza Shizuku API e Provider 13.1.5, sob licença MIT. O texto
+da licença acompanha o APK. O instalador original e não modificado do Shizuku
+13.6.0 acompanha o launcher; a instalação do aplicativo separado exige a
+confirmação do Android. Sua licença e condições originais estão preservadas no
+APK. [Origem oficial](https://shizuku.rikka.app/download/). O Shizuku não é parte
+do jogo nem um serviço da NEOWIZ. API e fontes: https://github.com/RikkaApps/Shizuku-API.
+O launcher não inclui mais LibADB, Conscrypt ou BouncyCastle.
+
 O pacote público inclui o carregador **BepInEx 5.4.23.5 para Windows x64**, obtido da versão oficial publicada pelo projeto BepInEx.
 
 - Projeto: https://github.com/BepInEx/BepInEx

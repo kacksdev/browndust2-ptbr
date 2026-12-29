@@ -1,35 +1,32 @@
 {
   "schemaVersion": 2,
-  "modVersion": "0.4.0",
-  "expectedEffectiveEntries": 271437,
+  "modVersion": "0.5.5",
+  "expectedEffectiveEntries": 275350,
   "protectedMusicKeys": 449,
-  "protectedMusicSources": 334,
-  "registeredExactCorrections": 57,
-  "retainedOriginalPending": 1,
-  "editoriallyCompletedEntries": 270546,
-  "contextPendingEntries": 442,
-  "literalNotUsedPending": 404,
-  "otherContextPending": 38,
+  "registeredExactCorrections": 50,
+  "retainedOriginalPending": 7,
+  "physicalRuntimeRows": 275339,
+  "source": "Byte-identical catalog from the validated PC 0.5.5 payload; no editorial changes during publication.",
   "files": [
     {
       "file": "complete-001.jsonl",
-      "bytes": 33554269,
-      "sha256": "ddf5fca219116bb794b60ea3ddc776fbf90e25aa379a7ce3c90b3b6fe3103ec4"
+      "bytes": 33554212,
+      "sha256": "d50e38616e93764ac199d64aa6a3636dfcac3cb965dbe3134b04c8d64f657574"
     },
     {
       "file": "complete-002.jsonl",
-      "bytes": 33554200,
-      "sha256": "b064d6257c8efc22cd9cc4363e4d313077c94ee9137e31f711aea47aed1ebbe5"
+      "bytes": 33554152,
+      "sha256": "6b978d804d4f438d185610154fae280bd4c2e7fba9b7f23368a4b99c215db7fd"
     },
     {
       "file": "complete-003.jsonl",
-      "bytes": 33554049,
-      "sha256": "7fa6f04e0331de2ceb4021e586a395bbf7cb522cda3a72466a7fddda97937984"
+      "bytes": 33554364,
+      "sha256": "3e40c24e9831eadf09194d296d427ec9ed8b5f9a78ed08d1c23e1d65af5846ae"
     },
     {
       "file": "complete-004.jsonl",
-      "bytes": 5097703,
-      "sha256": "e0b321a44f77522bd775bbde26b349477aceaedf8e3a5ba18dc2a0180a090475"
+      "bytes": 6802415,
+      "sha256": "2deb4280a06e7ff3431dd1348b19d8f65e5a1e9e702a253c2c92677bbf976116"
     },
     {
       "file": "hardcoded.jsonl",
@@ -46,8 +43,8 @@
         "complete-003.jsonl",
         "complete-004.jsonl"
       ],
-      "bytes": 105760221,
-      "sha256": "763b62891b8738c111f371ed94694954a4c140f483cdf36ca495364fe10863b9"
+      "bytes": 107465143,
+      "sha256": "1aa063ddb58cdde54b3161908e3ef9d21f267268d954bc8100450513ad5d78ee"
     },
     {
       "file": "hardcoded.jsonl",
@@ -57,5 +54,16 @@
       "bytes": 4113,
       "sha256": "7bca47ceaa71f30964b3280e95e358d3f87b93a973fb522e29e24733bc50a971"
     }
+  ],
+  "protectedMusicSources": 334,
+  "registeredExactPairDefinitions": 57,
+  "retainedOriginalPendingKeys": [
+    "common|NameTextTable|51009112",
+    "common|NameTextTable|51009122",
+    "common|NameTextTable|51009132",
+    "common|NameTextTable|51009142",
+    "common|NameTextTable|51009152",
+    "common|NameTextTable|51009162",
+    "common|ProfileTextTable|4001092"
   ]
 }

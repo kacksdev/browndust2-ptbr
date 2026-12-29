@@ -13,7 +13,7 @@ namespace BD2PTBR.Installer
 {
     public sealed class InstallerEngine
     {
-        public const string InstallerVersion = "0.3.1";
+        public const string InstallerVersion = "0.3.2";
         private const string StateFileName = "install-state.json";
         private const string JournalFileName = "pending-transaction.json";
         private const string RestorePointFileName = "restore-point.json";
@@ -82,7 +82,7 @@ namespace BD2PTBR.Installer
                     ? InstallationHealth.InstalledAndVerified
                     : InstallationHealth.RepairRequired;
                 inspection.Summary = inspection.Issues.Count == 0
-                    ? "A instalação foi verificada e todos os arquivos correspondem à versão publicada."
+                    ? "A instalação foi verificada e todos os arquivos correspondem ao pacote registrado."
                     : "A instalação precisa de reparo. Nenhum arquivo será alterado até sua confirmação.";
                 inspection.ModVersion = state.modVersion;
                 return inspection;

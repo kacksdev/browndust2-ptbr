@@ -5,7 +5,7 @@
     <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
     <TargetFramework>net472</TargetFramework>
     <Deterministic>True</Deterministic>
-    <Version>0.4.0</Version>
+    <Version>0.5.5</Version>
   </PropertyGroup>
   <PropertyGroup>
     <LangVersion>12.0</LangVersion>
@@ -13,7 +13,9 @@
     <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
   </PropertyGroup>
   <PropertyGroup />
-  <ItemGroup />
+  <ItemGroup>
+    <Compile Include="../../installer/BD2PTBR.Installer/LauncherProtocol.cs" Link="LauncherProtocol.cs" />
+  </ItemGroup>
   <ItemGroup>
     <Reference Include="BepInEx">
       <HintPath>..\..\lib\references\BepInEx.dll</HintPath>

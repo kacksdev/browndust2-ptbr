@@ -2,17 +2,33 @@
 import collections
 import hashlib
 import json
+import re
 import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
+# Use the same explicit source-bound original-retention registry as the runtime.
+# The manifest cannot authorize arbitrary missing translations.
+VALIDATOR = ROOT / "src/BD2PTBR.Plugin/BD2PTBR/CatalogEntryValidation.cs"
+ORIGINAL_SOURCE_HASHES = dict(re.findall(
+    r'\["([^"\n]+)"\]\s*=\s*"([a-f0-9]{64})"', VALIDATOR.read_text(encoding="utf-8-sig")))
+if not ORIGINAL_SOURCE_HASHES:
+    raise ValueError("Missing runtime original-retention registry")
+
+
 def original_pending(row):
-    return (row.get('key') == 'pack11012|QuestTextTable|60085000'
-            and row.get('scope') == 'pack11012' and row.get('table') == 'QuestTextTable'
-            and row.get('id') == 60085000 and row.get('source') == 'Strange Request(EN)'
-            and row.get('sourceHash') == '78d8f17aeb228ac19d808f2d23b17020b08df35b7e39ccdfd536b258aecf9bac'
+    key = row.get('key')
+    expected = ORIGINAL_SOURCE_HASHES.get(key)
+    if not expected or not isinstance(key, str):
+        return False
+    scope, table, identifier = key.split('|')
+    return (row.get('scope') == scope and row.get('table') == table
+            and row.get('id') == int(identifier)
+            and isinstance(row.get('source'), str)
+            and row.get('sourceHash') == expected
+            and hashlib.sha256(row['source'].encode('utf-8')).hexdigest() == expected
             and row.get('translation') is None and row.get('status') == 'original_pending'
             and row.get('applicationMode') == 'keep_original_pending')
 

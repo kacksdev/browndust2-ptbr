@@ -1,10 +1,10 @@
 # Roadmap
 
-## Beta e manutenção incremental
+## Manutenção incremental
 
 - Cobrir fontes novas ou alteradas sem refazer traduções preservadas.
 - Corrigir problemas confirmados de sentido, interface, instalação e compatibilidade.
-- Manter o atualizador universal com verificação, backup e recuperação.
+- Manter os launchers PC e Android com verificação, backup e recuperação.
 - Publicar compatibilidade somente após teste no cliente declarado.
 
 ## Revisão editorial progressiva

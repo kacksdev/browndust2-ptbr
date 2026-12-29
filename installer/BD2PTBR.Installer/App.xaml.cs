@@ -24,8 +24,13 @@ namespace BD2PTBR.Installer
                 return;
             }
 
+            try { LauncherProtocol.RegisterCurrentExecutable(); }
+            catch (Exception error) when (error is IOException || error is UnauthorizedAccessException || error is System.Security.SecurityException || error is System.ComponentModel.Win32Exception)
+            { System.Diagnostics.Trace.WriteLine("Atalho opcional do atualizador não registrado: " + error.GetType().Name); }
+
             var rootIndex = Array.FindIndex(e.Args, value => value == "--game-root");
-            var window = new MainWindow(rootIndex >= 0 && rootIndex + 1 < e.Args.Length ? e.Args[rootIndex + 1] : null);
+            var window = new MainWindow(rootIndex >= 0 && rootIndex + 1 < e.Args.Length ? e.Args[rootIndex + 1] : null,
+                e.Args.Contains("--wait-for-game-exit"));
             var receiptIndex = Array.FindIndex(e.Args, value => value == "--launcher-update-receipt");
             if (receiptIndex >= 0 && receiptIndex + 1 < e.Args.Length)
             {

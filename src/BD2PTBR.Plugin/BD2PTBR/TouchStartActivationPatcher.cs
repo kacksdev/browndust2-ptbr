@@ -66,6 +66,7 @@ internal static class TouchStartActivationPatcher
 			if (!original && !string.Equals(current, _translated, StringComparison.Ordinal)) return;
 			if (original) text.text = _translated;
 			PortugueseFontFallback.EnsureFor(text);
+			TitleUpdateNotice.Observe(text);
 			if (original && !_loggedMatch)
 			{
 				_loggedMatch = true;

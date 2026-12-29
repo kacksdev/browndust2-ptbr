@@ -1,0 +1,28 @@
+BD2 PT-BR Android — componentes de código aberto
+
+Código do launcher: Apache-2.0.
+A arte do jogo e o catálogo de tradução não são relicenciados por essa licença.
+Candidatas QA podem incluir um pacote de tradução para testes locais.
+
+Shizuku API e Provider 13.1.5 — RikkaW e contribuidores.
+MIT. Texto integral em assets/licenses/shizuku-api-MIT.txt.
+https://github.com/RikkaApps/Shizuku-API
+O APK oficial não modificado Shizuku 13.6.0.r1086.2650830c acompanha o launcher
+como instalador separado, com confirmação normal do Android. Não compilamos
+nem modificamos o aplicativo Shizuku. Licença e condições do projeto preservadas
+em assets/dependencies/SHIZUKU-LICENSE.txt e SHIZUKU-UPSTREAM-README.txt.
+SHA-256 do APK: 6e273ab0e991c4e79bc8b1bbb9b9dd739ccac1a8712a541a214078886b7b790f.
+Origem e alternativas oficiais de instalação:
+https://shizuku.rikka.app/download/
+
+Kotlin standard library 2.3.10 — JetBrains, Apache-2.0.
+AndroidX annotations — The Android Open Source Project, Apache-2.0.
+Textos de licença adicionais preservados em assets/licenses.
+
+O launcher usa a autorização concedida pelo usuário para os catálogos do BD2.
+O serviço de acesso fica ativo somente durante operações do launcher.
+O aplicativo oficial do jogo, sua assinatura e seu login não são modificados.
+A conexão HTTPS mantém a validação padrão de certificados.
+
+LibADB, SPAKE2, Conscrypt e Bouncy Castle pertenciam à implementação anterior
+de pareamento embutido e não integram as dependências desta versão.

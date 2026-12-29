@@ -4,8 +4,8 @@
 
 | Versão | Suporte |
 | --- | --- |
-| 0.1.x beta | Sim |
-| Pacotes anteriores privados | Não |
+| Release pública atual | Mantida |
+| Versões anteriores | Atualize para a Release atual |
 
 ## Relato privado
 

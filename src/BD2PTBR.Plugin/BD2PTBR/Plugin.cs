@@ -7,14 +7,14 @@ using UnityEngine;
 
 namespace BD2PTBR;
 
-[BepInPlugin("br.com.bd2ptbr.translation", "Brown Dust 2 PT-BR", "0.4.0")]
+[BepInPlugin("br.com.bd2ptbr.translation", "Brown Dust 2 PT-BR", "0.5.5")]
 public sealed class Plugin : BaseUnityPlugin
 {
 	public const string PluginGuid = "br.com.bd2ptbr.translation";
 
 	public const string PluginName = "Brown Dust 2 PT-BR";
 
-	public const string PluginVersion = "0.4.0";
+	public const string PluginVersion = "0.5.5";
 
 	private const int ExpectedCompleteCatalogEntries = 265270;
 
@@ -71,6 +71,7 @@ public sealed class Plugin : BaseUnityPlugin
 			}
 			RuntimeCoordinator.Initialize(_catalog, configEntry2.Value, base.Logger, missingOutputPath);
 			RuntimeHost.EnsureCreated();
+			TitleUpdateNotice.Initialize(base.Logger);
 			base.Logger.LogInfo("Coordenador otimizado registrado; varreduras globais ficaram limitadas à inicialização e às mudanças de cena.");
 			base.Logger.LogInfo("[PTBR-CICLO] Awake concluído.");
 		}
@@ -92,6 +93,7 @@ public sealed class Plugin : BaseUnityPlugin
 		}
 
 		RuntimeCoordinator.Disable();
+		TitleUpdateNotice.Disable();
 		RuntimeHost.DestroyIfCreated();
 		base.Logger.LogError("Falha ao instalar a tradução; todos os interceptores do mod foram desativados e o cliente seguirá com os textos originais. Motivo: " + failure);
 	}

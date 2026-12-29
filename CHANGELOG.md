@@ -2,6 +2,10 @@
 
 As notas detalhadas de cada versão pública ficam na respectiva Release do GitHub. Este arquivo conserva os marcos principais.
 
+## 0.5.5: Revisão 2, Android e novos launchers
+
+R2 e complemento da 2.41.13 integrados, primeiro launcher Android público com assistente Shizuku, fontes PT-BR, backups e atualização pelo aplicativo. Aviso de tradução nova no PC, notificações Android opcionais e novo ícone Glutti. Veja [notas, bases e limites](docs/releases/0.5.5.md).
+
 ## 0.4.0: revisão editorial
 
 Revisão editorial de diálogos, interface e descrições; correções de Aceleração, abertura, configurações e contadores de eventos. Pendências de fonte preservadas e documentadas, sem declaração de ausência de erros. Aplicativo 0.3.1 mantido. Veja [notas e validação](docs/releases/0.4.0.md).
