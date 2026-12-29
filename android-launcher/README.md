@@ -3,7 +3,7 @@
 Aplicativo Kotlin nativo, sem Compose, para o jogo oficial da Google Play.
 Usa Shizuku guiado quando o acesso comum não está disponível e inclui seu
 instalador oficial não modificado. Mod e launcher têm versões independentes:
-tradução0.5.5 e aplicativo0.2.7.
+tradução0.5.5 e aplicativo0.2.8.
 
 ## Compilação de produção
 

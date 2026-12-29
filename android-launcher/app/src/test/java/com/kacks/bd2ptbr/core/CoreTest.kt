@@ -95,6 +95,38 @@ class CoreTest {
         f.engine().restore();assertEquals("0.1.0",f.engine().inspect().installed);assertTrue(File(f.game,f.paths[0]).readText().startsWith("primeira"))
         f.engine().remove();assertNull(f.engine().inspect().installed);f.originals.forEach{(p,b)->assertArrayEquals(b,File(f.game,p).readBytes())};assertArrayEquals(index,File(f.game,FILELIST).readBytes())
     } }
+    @Test fun firstInstallRestorationCanSafelyToggleOriginalsAndTranslation() { Fixture().use { f ->
+        f.install("0.1.0","translated")
+        f.engine().restore()
+        assertNull(f.engine().inspect().installed)
+        f.originals.forEach { (p,b)->assertArrayEquals(b,File(f.game,p).readBytes()) }
+        f.engine().restore()
+        assertEquals("0.1.0",f.engine().inspect().installed)
+        f.engine().verify()
+        f.engine().restore()
+        assertNull(f.engine().inspect().installed)
+        f.originals.forEach { (p,b)->assertArrayEquals(b,File(f.game,p).readBytes()) }
+    } }
+    @Test fun restorationPreservesUnknownChangesWithOrWithoutInstalledState() {
+        for(installed in listOf(false,true))for(duringPreparation in listOf(false,true))Fixture().use { f ->
+            f.install("0.1.0","translated")
+            if(!installed)f.engine().restore()
+            val stateFile=File(f.state,"state.json")
+            val previousState=stateFile.takeIf { it.exists() }?.readText()
+            val point=File(f.state,"restore.json").readBytes()
+            val p=f.paths[0];val unknown="unqualified official update".toByteArray()
+            val untouched=File(f.game,f.paths[1]).readBytes()
+            if(duringPreparation)f.files.beforePull={ path->
+                if(path==p){f.files.beforePull=null;File(f.game,p).writeBytes(unknown)}
+            } else File(f.game,p).writeBytes(unknown)
+            reject { f.engine().restore() }
+            assertArrayEquals(unknown,File(f.game,p).readBytes())
+            assertArrayEquals(untouched,File(f.game,f.paths[1]).readBytes())
+            assertEquals(previousState,stateFile.takeIf { it.exists() }?.readText())
+            assertArrayEquals(point,File(f.state,"restore.json").readBytes())
+            assertFalse(File(f.state,"pending.json").exists())
+        }
+    }
     @Test fun unknownOfficialHotfixIsNeverOverwrittenAsRepair() { Fixture().use { f ->
         f.install("0.1.0","one")
         val changed=File(f.game,f.paths[0]);changed.writeText("unknown official hotfix or corruption")

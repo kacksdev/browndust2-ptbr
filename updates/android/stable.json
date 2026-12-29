@@ -21,12 +21,12 @@
     }
   ],
   "launcher": {
-    "version": "0.2.7",
-    "versionCode": 19,
+    "version": "0.2.8",
+    "versionCode": 20,
     "packageName": "com.kacks.bd2ptbr",
     "signerSha256": "da709a7926902649902ddc93c9f628248f6f0c562e2bfa4bf581949df8298e3e",
     "url": "https://github.com/kacksdev/browndust2-ptbr/releases/download/v0.5.5/BD2PTBR-Android.apk",
-    "bytes": 4096960,
-    "sha256": "07ff42084654e3a988590a8185c442761d4ca9d301360f971386115135b23e68"
+    "bytes": 4096964,
+    "sha256": "d363049217479259b410d453928d816c0b0db7f358d4a623e7e7b0e5e72f3463"
   }
 }

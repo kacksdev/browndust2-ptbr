@@ -141,11 +141,18 @@ class Engine(private val root: File, private val files: GameFiles, private val l
         files.requireClosed(); recoverInternal()
         requireThat(point.exists(), "Não há versão anterior preservada")
         val saved = JSONObject(point.readText()); val guard = Manifest.parse(saved.getString("guard")); validateIdentity(guard)
-        val old = state(); old?.let { val m = manifest(it); validateIdentity(m); m.sources.forEach { s -> requireThat(matches(s.path, expected(m, s.path)), "Repare a instalação antes de restaurar") } }
+        val old = state()
+        val current = old?.let { manifest(it) } ?: guard
+        validateIdentity(current)
+        val baseline = current.sources.associate { s ->
+            val required = if (old != null) expected(current, s.path) else Fingerprint(s.bytes, s.hash)
+            requireThat(matches(s.path, required), "Arquivos do jogo mudaram; verifique a compatibilidade antes de restaurar")
+            s.path to required
+        }
         val entries = saved.getJSONArray("entries"); val changes = linkedMapOf<String, File>()
         for (i in 0 until entries.length()) { val e = entries.getJSONObject(i); val file = backup(saved, e); changes[targetPath(e.getString("path"))] = file }
         val previous = saved.optString("oldState").takeIf { it.isNotEmpty() }?.let { JSONObject(it) }
-        transact("restore", changes, old, previous, guard)
+        transact("restore", changes, old, previous, guard, baseline)
     }
     private fun backup(j: JSONObject, e: JSONObject): File {
         val id = j.getString("id"); requireThat(id.matches(Regex("[0-9a-f-]{36}")), "ID da transação inválido")

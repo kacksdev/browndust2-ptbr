@@ -12,7 +12,7 @@ android {
     defaultConfig {
         applicationId = "com.kacks.bd2ptbr"
         minSdk = 26; targetSdk = 36
-        versionCode = 19; versionName = "0.2.7"
+        versionCode = 20; versionName = "0.2.8"
         buildConfigField("String", "ANDROID_FEED", "\"https://raw.githubusercontent.com/kacksdev/browndust2-ptbr/main/updates/android/stable.json\"")
         buildConfigField("String", "QA_BUNDLE_SHA256", "\"\"")
         buildConfigField("long", "QA_BUNDLE_BYTES", "0L")
