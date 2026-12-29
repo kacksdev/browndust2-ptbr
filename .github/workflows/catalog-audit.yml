@@ -44,7 +44,7 @@ jobs:
             echo "O runtime aceitou correções sem cliente qualificado"
             exit 1
           fi
-          python -c 'import json; r=json.load(open("work/runtime-unqualified.json")); assert r["qualifiedBuild"] is False and r["ready"] is False and r["runtimeMarkerFailures"] == 57'
+          python -c 'import json; r=json.load(open("work/runtime-unqualified.json")); assert r["qualifiedBuild"] is False and r["ready"] is False and r["runtimeMarkerFailures"] == json.load(open("catalog/manifest.json"))["registeredExactCorrections"]'
       - name: Conferir layout escopado
         run: dotnet run --project tools/MenuLayoutTests -c Release
       - name: Confirmar relatórios reproduzíveis

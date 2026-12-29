@@ -7,15 +7,16 @@
     <ApplicationIcon>Assets\kacks-installer.ico</ApplicationIcon>
     <RootNamespace>BD2PTBR.Installer</RootNamespace>
     <ApplicationManifest>app.manifest</ApplicationManifest>
-    <Version>0.3.1</Version>
-    <FileVersion>0.3.1.0</FileVersion>
-    <AssemblyVersion>0.3.1.0</AssemblyVersion>
+    <Version>0.3.2</Version>
+    <FileVersion>0.3.2.0</FileVersion>
+    <AssemblyVersion>0.3.2.0</AssemblyVersion>
     <Deterministic>true</Deterministic>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <LangVersion>latest</LangVersion>
     <Nullable>disable</Nullable>
     <PlatformTarget>x64</PlatformTarget>
     <Prefer32Bit>false</Prefer32Bit>
+    <EmbeddedPayloadPath Condition="'$(EmbeddedPayloadPath)' == ''">Payload\BD2PTBR-payload.zip</EmbeddedPayloadPath>
   </PropertyGroup>
 
   <ItemGroup>
@@ -29,9 +30,9 @@
   <ItemGroup>
     <Resource Include="Assets\installer-background.png" />
     <Resource Include="Assets\kacks-installer.ico" />
-    <EmbeddedResource Include="Payload\BD2PTBR-payload.zip"
+    <EmbeddedResource Include="$(EmbeddedPayloadPath)"
                       LogicalName="BD2PTBR.Payload.zip"
-                      Condition="'$(IncludeEmbeddedPayload)' == 'true' And Exists('Payload\BD2PTBR-payload.zip')" />
+                      Condition="'$(IncludeEmbeddedPayload)' == 'true' And Exists('$(EmbeddedPayloadPath)')" />
     <EmbeddedResource Include="Assets\THIRD-PARTY-NOTICES.txt"
                       LogicalName="BD2PTBR.ThirdPartyNotices.txt"
                       Condition="Exists('Assets\THIRD-PARTY-NOTICES.txt')" />

@@ -19,14 +19,51 @@ namespace BD2PTBR.Installer
         private InstallationInspection _inspection;
         private UpdateRelease _release;
         private LauncherRelease _launcherRelease;
+        private bool _waitingForGameExit;
+        private bool _closed;
+#if BD2_OFFLINE_PREVIEW
+        private bool _localPreview;
+#endif
 
-        public MainWindow(string initialGameRoot = null)
+        public MainWindow(string initialGameRoot = null, bool waitForGameExit = false)
         {
             InitializeComponent();
             ConfigureResponsiveWindow();
             AppVersionText.Text = "APLICATIVO " + InstallerEngine.InstallerVersion;
-            Loaded += async (_, __) => { await DetectAndInspectAsync(initialGameRoot); await CheckUpdatesAsync(); };
-            Closing += (_, e) => { if (_busy) e.Cancel = true; };
+            Loaded += async (_, __) => {
+                if (waitForGameExit && !await WaitForGameExitAsync()) return;
+                if (_closed) return;
+                await DetectAndInspectAsync(initialGameRoot); await CheckUpdatesAsync();
+            };
+            Closing += (_, e) => { if (_busy && !_waitingForGameExit) e.Cancel = true; };
+            Closed += (_, __) => { _closed = true; };
+        }
+
+        private async Task<bool> WaitForGameExitAsync()
+        {
+            _waitingForGameExit = true;
+            SetBusy(true);
+            SetStatus("AGUARDANDO O JOGO FECHAR", "O launcher foi aberto pelo aviso do mod de tradução. Nenhuma instalação foi iniciada.", Brushes.White);
+            try {
+                // Unity can take over a minute to release resources on an HDD.
+                // Keep the UI responsive and cancellable while waiting; never
+                // terminate the process or start installation while it is alive.
+                for (var attempt = 0; attempt < 1200 && !_closed; attempt++) {
+                    var processes = Process.GetProcessesByName("BrownDust II");
+                    var running = processes.Length > 0;
+                    foreach (var process in processes) process.Dispose();
+                    if (!running) return true;
+                    await Task.Delay(250);
+                }
+                if (!_closed) SetStatus("O JOGO CONTINUA ABERTO", "Feche o jogo e use Buscar atualização. Sua instalação foi preservada.", Brushes.LightGray);
+                return false;
+            } catch (Exception error) when (error is InvalidOperationException || error is System.ComponentModel.Win32Exception || error is System.Security.SecurityException) {
+                if (!_closed) SetStatus("CONFIRA SE O JOGO ESTÁ FECHADO", "Não foi possível confirmar o encerramento. Abra o launcher novamente para continuar.", Brushes.LightGray);
+                return false;
+            } finally {
+                _waitingForGameExit = false;
+                if (!_closed) SetBusy(false, true);
+            }
         }
 
         private void ConfigureResponsiveWindow()
@@ -121,7 +158,7 @@ namespace BD2PTBR.Installer
                 PrimaryButton.Content = _release.modVersion == _inspection.ModVersion
                     ? "REPARAR / REINSTALAR"
                     : (installed ? "ATUALIZAR PARA " : "INSTALAR ") + _release.modVersion;
-                PrimaryButton.ToolTip = "Baixa e aplica o catálogo após conferir a integração e criar o backup.";
+                PrimaryButton.ToolTip = "Aplica o catálogo após conferir a integração e criar o backup.";
             }
             else
             {
@@ -139,7 +176,7 @@ namespace BD2PTBR.Installer
         private async void PrimaryAction_OnClick(object sender, RoutedEventArgs e)
         {
             if (_busy || _inspection == null || _release == null) return;
-            if (MessageBox.Show("Baixar e aplicar o mod " + _release.modVersion + " neste cliente? Um backup será criado antes de qualquer alteração.", "Confirmar atualização", MessageBoxButton.YesNo, MessageBoxImage.Question) != MessageBoxResult.Yes) return;
+            if (MessageBox.Show("Aplicar o mod " + _release.modVersion + " neste cliente? Um backup será criado antes de qualquer alteração.", "Confirmar atualização", MessageBoxButton.YesNo, MessageBoxImage.Question) != MessageBoxResult.Yes) return;
             await RunOperationAsync(InstallerAction.Install);
         }
 
@@ -172,6 +209,31 @@ namespace BD2PTBR.Installer
             try
             {
                 var root = _inspection?.GameRoot;
+#if BD2_OFFLINE_PREVIEW
+                // A deliberately compiled owner-preview executable. Normal
+                // release builds never substitute a local package for the feed.
+                _localPreview = false;
+                if (root == null) {
+                    SetStatus("PRÉVIA LOCAL · NÃO PUBLICADA", "Selecione a pasta do jogo para conferir o pacote de avaliação.", Brushes.White);
+                    return;
+                }
+                var manifest = await Task.Run(() => {
+                    using (var package = EmbeddedPayload.Open()) {
+                        GameCompatibility.EnsureCompatible(root, package.Manifest);
+                        return package.Manifest;
+                    }
+                });
+                Version previewInstalled;
+                if (Version.TryParse(_inspection.ModVersion, out previewInstalled) && previewInstalled > Version.Parse(manifest.modVersion))
+                    throw new InvalidOperationException("A tradução instalada é mais recente que esta prévia. Use o launcher normal.");
+                _release = new UpdateRelease { modVersion = manifest.modVersion, testedClientVersion = manifest.testedClientVersion };
+                _launcherRelease = null;
+                _localPreview = true;
+                UpdateAppButton.Visibility = Visibility.Collapsed;
+                CatalogReferenceText.Text = "Catálogo de avaliação para o cliente " + manifest.testedClientVersion + ".";
+                SetStatus("PRÉVIA LOCAL · NÃO PUBLICADA", "Mod " + manifest.modVersion + " incluído para teste. A instalação exige sua confirmação.", Brushes.White);
+                AddLog("Pacote incluído conferido pela mesma validação da instalação. Nenhuma consulta ou publicação de canal nesta prévia.");
+#else
                 UpdateAvailability available;
                 using (var service = new UpdateService()) available = await service.CheckAllAsync(root, CancellationToken.None);
                 _release = available.Mod;
@@ -179,7 +241,7 @@ namespace BD2PTBR.Installer
                 UpdateAppButton.Visibility = _launcherRelease == null ? Visibility.Collapsed : Visibility.Visible;
                 UpdateAppButton.Content = _launcherRelease == null ? "ATUALIZAR APLICATIVO" : "ATUALIZAR APLICATIVO " + _launcherRelease.version;
                 Version installed;
-                if (_release != null && Version.TryParse(_inspection.ModVersion, out installed) && Version.Parse(_release.modVersion) < installed) _release = null;
+                if (_release != null && _inspection != null && Version.TryParse(_inspection.ModVersion, out installed) && Version.Parse(_release.modVersion) < installed) _release = null;
                 if (_inspection == null)
                 {
                     SetStatus("SELECIONE A PASTA DO JOGO", "Canal oficial consultado. Escolha a pasta do jogo para instalar o catálogo.", Brushes.White);
@@ -198,6 +260,7 @@ namespace BD2PTBR.Installer
                     AddLog("Canal validado: mod " + _release.modVersion + "; referência do catálogo " + reference + ". A data do catálogo não bloqueia uma integração reconhecida.");
                 }
                 if (_launcherRelease != null) AddLog("Nova versão do aplicativo disponível: " + _launcherRelease.version + ". Use Atualizar aplicativo para receber as melhorias e o ícone.");
+#endif
             }
             catch (Exception error) { PresentFailure(OperationReport.Failure("CheckUpdate", _inspection?.GameRoot, error)); }
             finally { SetBusy(false, true); UpdatePrimaryAction(); RestoreButton.IsEnabled = _inspection?.CanRestore == true; }
@@ -280,7 +343,12 @@ namespace BD2PTBR.Installer
                 else
                 {
                     if (_release == null) throw new InvalidOperationException("Consulte o canal de atualização antes de instalar.");
+#if BD2_OFFLINE_PREVIEW
+                    if (!_localPreview) throw new InvalidOperationException("Confira o pacote de avaliação antes de instalar.");
+                    var options = new InstallerEngineOptions { ExpectedModVersion = _release.modVersion };
+#else
                     var options = await new UpdateService().DownloadAsync(_release, gameRoot, progress, CancellationToken.None);
+#endif
                     report = await Task.Run(() => new InstallerEngine().Install(gameRoot, progress, options));
                 }
 

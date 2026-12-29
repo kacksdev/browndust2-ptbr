@@ -1,23 +1,36 @@
-# Compatibilidade
+# Compatibilidade e limites
 
-A [Release atual](https://github.com/kacksdev/browndust2-ptbr/releases/latest) registra o cliente efetivamente testado e a referência do catálogo. O [canal estável](../updates/stable.json) publica os pacotes, o perfil de integração e as atualizações do aplicativo.
+Consulte a Release para os downloads e as bases compatíveis com cada versão da tradução.
 
-## Catálogo e integração
+| Plataforma | Requisito | Como a compatibilidade é tratada |
+| --- | --- | --- |
+| PC | Windows x64, cliente oficial com integração reconhecida | O launcher confere a estrutura do cliente e o pacote antes de instalar. A versão de referência do catálogo não é um prazo de validade. |
+| Android | Cliente oficial da Google Play, arquitetura e arquivos correspondentes ao pacote | O launcher confere a identidade do jogo e os hashes de origem esperados; recusa arquivos desconhecidos. |
+| Acesso Android | Armazenamento comum quando disponível; Shizuku quando necessário | A configuração depende do sistema e do fabricante. Não há garantia universal baseada apenas no número do Android. |
 
-A versão do jogo até a qual os textos foram atualizados é uma referência de cobertura, não um prazo de validade do mod. O aplicativo permite instalar o catálogo existente em clientes posteriores quando reconhece a estrutura necessária para a integração. Textos novos ou alterados sem correspondência válida continuam no idioma original.
+As bases, aparelhos, operações e limites efetivamente validados ficam nas notas
+da [Release atual](https://github.com/kacksdev/browndust2-ptbr/releases/latest).
+O marco de estreia para PC e Android está nas [notas da 0.5.5](./releases/0.5.5.md).
 
-O perfil atual verifica o cliente Windows x64 com Mono e as estruturas de tabelas, central de localização, renderização, fontes e guia usadas pelo plugin. Essa inspeção lê metadados sem executar as bibliotecas do jogo. Mudanças de número de versão, pacote ou conteúdo sem impacto nessas capacidades não bloqueiam a instalação. Se uma capacidade essencial mudar, o aplicativo informa o impedimento; isso pode exigir uma nova integração.
+No PC, a data de referência do catálogo não é uma garantia sobre todos os textos de um cliente posterior. No Android, os arquivos de origem e a identidade do cliente precisam corresponder ao pacote validado. Arquivos desconhecidos são recusados.
 
-Os hashes exatos do cliente continuam registrados para transações e restauração de backups. Um ponto de recuperação não deve ser aplicado a um cliente diferente daquele em que foi criado. Eles não definem a validade temporal do catálogo no perfil atual.
+## Cobertura
 
-## Depois de uma atualização oficial
+A Release informa o estado editorial e as retenções de cada catálogo. Entradas
+sem evidência suficiente ou com impedimento técnico podem permanecer no original;
+elas não são substituídas por textos incompatíveis para elevar um percentual.
+As capturas ilustram o projeto; o registro de origem acompanha a galeria.
 
-1. Conclua a atualização pelo Starter e os downloads adicionais solicitados pelo jogo.
-2. Feche o jogo e o Starter.
-3. Abra o mesmo BD2PTBR.exe e use **Buscar atualização**.
-4. Atualize o catálogo quando houver uma nova versão. A referência de cobertura aparece no aplicativo.
-5. Use **Atualizar aplicativo** quando essa ação for oferecida para receber melhorias do atualizador.
+Os textos de abertura do Android, incluindo “Touch to Start” e avisos anteriores à entrada, continuam no original. O launcher abre o jogo oficial da Google Play.
 
-**Verificar** confere a integridade do mod instalado. **Restaurar versão anterior** recupera seu estado local, sujeito ao mesmo cliente e a backups íntegros; não desfaz atualizações oficiais.
+A correção de fontes foi conferida em menus, Histórias Cotidianas, Códice, Glossário e pesquisa. O mantenedor também confirmou acentos e caracteres especiais em aparelho físico.
 
-O runtime valida o catálogo e os pontos essenciais antes de permanecer ativo. A compatibilidade estrutural reduz a manutenção causada por atualizações de conteúdo, mas não garante que toda mudança futura do cliente seja suportada. Consulte [Instalação e recuperação](./INSTALACAO.md).
+## Atualizações futuras
+
+O projeto não promete compatibilidade automática com qualquer atualização do jogo. Uma atualização pode acrescentar textos, substituir bancos ou mudar a integração. Conclua o download oficial e consulte o launcher novamente. Não substitua bancos novos por cópias antigas para forçar compatibilidade.
+
+## Desempenho
+
+O launcher Android é nativo, com fundo estático e sem animação contínua. Não precisa permanecer aberto para jogar. O teste em BlueStacks não substitui a medição no celular; não há alegação de custo zero nem de FPS garantido.
+
+Os testes não representam todos os aparelhos ou versões do Android. Se encontrar um problema, consulte o suporte e informe cliente, Android e modelo do aparelho.

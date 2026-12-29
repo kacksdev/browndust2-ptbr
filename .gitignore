@@ -22,3 +22,13 @@ BepInEx/
 doorstop_config.ini
 winhttp.dll
 .doorstop_version
+
+# Android build caches and local signing material
+**/build/
+**/.gradle/
+**/.kotlin/
+**/local.properties
+*.p12
+*.pfx
+*.jks
+*.keystore

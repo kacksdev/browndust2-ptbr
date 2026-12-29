@@ -127,6 +127,10 @@ internal sealed class TranslationCatalog
 		var targetEntries = dictionary.Where(x => !originalPending.Contains(x.Key)).Select(x => x.Value);
 		HashSet<string> translatedOutputs = BuildTranslatedOutputIndex(targetEntries);
 		HashSet<string> protectedOriginalSources = BuildProtectedOriginalSourceIndex(targetEntries);
+        // A withheld source must also stay out of source-only fallback even if
+        // another approved key happens to share that original (e.g. a birthday).
+        protectedOriginalSources.UnionWith(dictionary.Where(x => originalPending.Contains(x.Key))
+            .Select(x => NormalizeGameText(x.Value.Source)));
 		return new TranslationCatalog(dictionary, translationsByTableAndSource, translationsBySource, translatedOutputs, protectedOriginalSources, logger, exactOnly, originalPending);
 	}
 

@@ -4,9 +4,9 @@
   <img src="./assets/bd2-hero-light.png" alt="Brown Dust 2 — tradução comunitária PT-BR" width="100%" />
 </picture>
 
-<h1 align="center">BROWN DUST 2 PT-BR / PC</h1>
-<p align="center"><strong>TRADUÇÃO COMUNITÁRIA / BETA / WINDOWS X64</strong></p>
-<p align="center"><code>GRATUITO</code>&nbsp;&nbsp;<code>ATUALIZADOR UNIVERSAL</code>&nbsp;&nbsp;<code>BACKUP E RECUPERAÇÃO</code></p>
+<h1 align="center">BROWN DUST 2 PT-BR</h1>
+<p align="center"><strong>TRADUÇÃO COMUNITÁRIA / PC E ANDROID</strong></p>
+<p align="center"><code>GRATUITO</code>&nbsp;&nbsp;<code>UM LAUNCHER POR PLATAFORMA</code>&nbsp;&nbsp;<code>BACKUP E RECUPERAÇÃO</code></p>
 <p align="center">
   <a href="https://github.com/kacksdev/browndust2-ptbr/releases/latest"><strong>DOWNLOAD E VERSÃO ATUAL</strong></a>
   &nbsp;·&nbsp;<a href="./docs/INSTALACAO.md">INSTALAÇÃO E ATUALIZAÇÃO</a>
@@ -15,108 +15,98 @@
 
 ## 01 / O PROJETO
 
-Brown Dust 2 PT-BR é uma tradução comunitária gratuita para a versão de PC do jogo. O projeto apresenta os textos do cliente em português brasileiro, preservando variáveis, formatação e elementos que devem permanecer no original, como títulos musicais.
+Brown Dust 2 PT-BR é uma tradução comunitária gratuita para PC e Android. Menus, diálogos, histórias e descrições em português brasileiro, preservando identificadores, variáveis, formatação e elementos que devem permanecer no original.
 
-A tradução é uma beta de cobertura ampla, com auxílio de IA e revisão incremental. Cobertura técnica não significa revisão humana integral: ainda podem existir escolhas literais, inconsistências ou textos novos sem tradução. O marco 1.0 fica reservado para uma etapa editorial mais madura.
-
-Projeto criado, dirigido, mantido e validado por **Kacks**, sem afiliação, patrocínio ou endosso da NEOWIZ ou da GAMFS N.
+Projeto criado, dirigido, mantido e validado por **Kacks**, sem afiliação, patrocínio ou endosso da NEOWIZ ou da GAMFS N. A tradução recebe revisões e complementos; atualizações do jogo podem acrescentar textos ainda sem tradução.
 
 ## 02 / VERSÃO E COMPATIBILIDADE
 
-A [Release atual](https://github.com/kacksdev/browndust2-ptbr/releases/latest) é a referência para versão, alterações, clientes validados, cobertura e hashes. O [canal estável do atualizador](https://raw.githubusercontent.com/kacksdev/browndust2-ptbr/main/updates/stable.json) informa os pacotes disponíveis e seus requisitos. O histórico fica nas [Releases](https://github.com/kacksdev/browndust2-ptbr/releases), sem exigir a reescrita desta página a cada atualização.
+A [Release atual](https://github.com/kacksdev/browndust2-ptbr/releases/latest) é a referência para versão, alterações, clientes validados, limites conhecidos e hashes. O histórico fica nas [Releases](https://github.com/kacksdev/browndust2-ptbr/releases), sem exigir a reescrita desta página a cada atualização.
 
-O aplicativo consulta o canal oficial, informa até qual versão do jogo o catálogo foi atualizado e confere a estrutura necessária para integrar a tradução. Um catálogo defasado continua instalável quando essa integração é reconhecida; textos novos ou alterados sem correspondência permanecem no original.
+Cada launcher consulta seu canal oficial: [PC](https://raw.githubusercontent.com/kacksdev/browndust2-ptbr/main/updates/stable.json) e [Android](https://raw.githubusercontent.com/kacksdev/browndust2-ptbr/main/updates/android/stable.json). Os downloads são separados do aplicativo, para continuar usando o mesmo launcher nas próximas versões.
 
-Atualizações de conteúdo e mudanças na integração são tratadas separadamente. Se uma atualização modificar uma estrutura essencial do cliente, poderá ser necessária uma adaptação do mod. A versão do catálogo, sozinha, não é motivo para impedir a instalação.
+No PC, o aplicativo verifica a estrutura necessária para integrar o catálogo. No Android, o pacote exige correspondência com os arquivos originais esperados. Uma atualização oficial pode exigir um novo pacote; não force arquivos antigos sobre uma base diferente. Veja [Compatibilidade e limites](./docs/COMPATIBILIDADE.md).
 
 ## 03 / INSTALAR OU ATUALIZAR
 
-1. Atualize Brown Dust 2 pelo Starter oficial e feche o jogo e o launcher.
-2. Na primeira instalação, baixe **BD2PTBR.exe**, indicado na [Release atual](https://github.com/kacksdev/browndust2-ptbr/releases/latest).
-3. Abra o aplicativo e confirme a pasta que contém `BrownDust II.exe`.
-4. Use **Buscar atualização**, selecione **Instalar**, **Atualizar** ou **Reparar / Reinstalar** quando o pacote compatível aparecer e confirme a operação.
-5. Aguarde a confirmação da operação e abra o jogo normalmente pelo launcher oficial.
+### PC
 
-Nas próximas atualizações, abra o mesmo aplicativo e use **Buscar atualização**. O catálogo é instalado pelo botão principal. Quando houver uma nova versão do próprio aplicativo, aparece **Atualizar aplicativo**; ele baixa o novo executável, preserva a versão anterior e reinicia. A migração de aplicativos antigos que ainda não possuem essa função é explicada na Release.
+1. Atualize Brown Dust 2 pelo Starter oficial, conclua os downloads internos e feche o jogo.
+2. Baixe **[BD2PTBR.exe](https://github.com/kacksdev/browndust2-ptbr/releases/latest/download/BD2PTBR.exe)** e abra o aplicativo.
+3. Confirme a pasta que contém `BrownDust II.exe`.
+4. Use **Buscar atualização**, escolha **Instalar**, **Atualizar** ou **Reparar / Reinstalar** e confirme.
+5. Aguarde a conclusão e abra o jogo normalmente pelo Starter oficial.
 
-É necessária conexão com a internet para consultar o canal e baixar os pacotes por HTTPS do GitHub. A consulta não inicia o download sem sua confirmação.
+### Android
 
-O aplicativo também oferece **Verificar**, **Reparar / Reinstalar**, **Remover** e **Restaurar versão anterior**. O guia completo está em [Instalação e recuperação](./docs/INSTALACAO.md).
+1. Atualize o jogo oficial da Play Store, conclua os downloads internos e feche-o.
+2. Instale **[BD2PTBR-Android.apk](https://github.com/kacksdev/browndust2-ptbr/releases/latest/download/BD2PTBR-Android.apk)**.
+3. Se aparecer **Preparar acesso**, siga o assistente ilustrado. O instalador oficial do Shizuku já acompanha o launcher.
+4. Use **Buscar atualizações**, escolha **Instalar tradução** e confirme.
+5. Aguarde a conferência final e toque em **Abrir jogo oficial**.
 
-> **Code → Download ZIP não é o instalador.** Esse botão baixa o código-fonte. Use os arquivos indicados na Release.
+No jogo, selecione **Inglês** como idioma dos textos. A dublagem continua à sua escolha.
+
+Nos Androids com pasta protegida, o acesso precisa ser preparado com Shizuku. O guia explica o pareamento, a inicialização e a autorização. Após reiniciar o celular, pode ser necessário iniciar o acesso novamente para gerenciar a tradução. Para jogar com ela instalada, o launcher e o Shizuku não precisam ficar abertos; você pode sair do Wi-Fi e usar a conexão habitual. [Passo a passo e ajuda](./docs/INSTALACAO.md).
+
+Nas próximas versões, abra o mesmo launcher e use **Buscar atualização/atualizações**. Quando houver uma nova versão do aplicativo, ele também informa. No Android, confirme a instalação do APK pelo sistema. Nenhuma tradução é baixada ou instalada sem confirmação.
+
+Os aplicativos oferecem instalação, atualização, verificação, reparo, remoção e restauração da versão anterior. Não desinstale nem limpe os dados do launcher Android para atualizar, pois ele guarda os backups.
+
+> **Code → Download ZIP não é o instalador.** Use os arquivos indicados na Release.
 
 ## 04 / INTEGRIDADE E RECUPERAÇÃO
 
-- Downloads limitados às Releases oficiais do projeto, por HTTPS, com verificação de tamanho e SHA-256.
-- Compatibilidade conferida novamente antes da aplicação.
-- Backup verificado antes de alterar arquivos gerenciados.
-- Recuperação transacional de falhas e de operações interrompidas, sujeita à validade do cliente e dos backups.
-- Restauração manual do ponto anterior somente com o mesmo cliente, backups íntegros e arquivos gerenciados sem alterações externas.
-- Preservação de arquivos externos ao mod e bloqueio de alterações em executáveis ou bancos proprietários do jogo.
+- Downloads pelas Releases oficiais do projeto, com conferência de tamanho e SHA-256.
+- Compatibilidade verificada antes da aplicação.
+- Backups conferidos antes de alterar arquivos gerenciados.
+- Recuperação de falhas e operações interrompidas, conforme a validade do cliente e dos backups.
+- Preservação dos arquivos externos ao mod e dos dados da conta do jogo.
 
-Os backups e o estado ficam em `%LOCALAPPDATA%\Kacks\BD2PTBR\instances`. Não apague essa pasta se pretende usar a recuperação.
+No PC, preserve `%LOCALAPPDATA%\Kacks\BD2PTBR\instances`. No Android, preserve os dados do launcher. **Restaurar versão anterior** recupera o estado local do mod; não desfaz uma atualização oficial do jogo. [Backup e recuperação](./docs/RECUPERACAO.md).
 
-**Restaurar versão anterior** recupera o estado local do mod; não reverte uma atualização oficial do jogo. Se a recuperação for bloqueada, preserve os backups e consulte o [suporte](./SUPPORT.md).
+O executável Windows não possui certificado comercial de assinatura de código. Baixe pelas páginas oficiais e confira os hashes; não desative o antivírus para instalar.
 
-O executável não possui certificado comercial de assinatura de código. O Windows pode exibir um aviso de fornecedor desconhecido. Baixe somente pelas páginas oficiais e confira o SHA-256 da Release; não desative o antivírus para instalar.
+## 05 / ATUALIZAÇÕES E AVISOS
 
-## 05 / ATUALIZAÇÕES DO JOGO
+O launcher do mod não substitui o Starter da NEOWIZ, a Play Store nem os downloads internos do jogo. Conclua a atualização oficial antes de gerenciar a tradução.
 
-O atualizador do mod não substitui o Starter da NEOWIZ. O Starter atualiza o cliente; o próprio jogo também pode baixar dados adicionais. Conclua essas etapas antes de atualizar o mod.
+No PC, versões do mod que incluem esse recurso podem mostrar um aviso discreto na tela inicial quando houver nova tradução. O **X** dispensa o cartão; clicar nele abre o launcher e encerra normalmente o jogo para atualizar. Abra o launcher uma vez depois de baixá-lo ou movê-lo para registrar sua localização.
 
-O botão **Abrir Starter oficial** abre o atualizador registrado pelo jogo naquele computador, sem caminho fixo nem comandos no Win+R. Ele não instala o mod; feche o jogo antes de usá-lo e conclua a atualização pelo aplicativo oficial.
-
-Conteúdo acrescentado depois do catálogo publicado pode continuar em inglês. Uma tradução antiga só deve ser aplicada quando corresponder ao original esperado; incompatibilidades não são resolvidas forçando arquivos antigos.
+No Android, os avisos são opcionais: **Ajuda → Notificações de atualização**. Eles usam as notificações do sistema, respeitam permissões e restrições de bateria e abrem o launcher ao tocar. Não instalam atualizações automaticamente. [Como funcionam os avisos](./docs/ATUALIZACOES.md).
 
 ## 06 / TRADUÇÃO EM JOGO
 
-Capturas reais com a tradução ativa. Elas ilustram o projeto e não certificam, isoladamente, compatibilidade com clientes posteriores.
+Capturas reais com a tradução ativa. Clique em uma imagem para abrir o original. Elas ilustram o projeto; a Release informa as bases efetivamente validadas.
+
+### PC
 
 <table width="100%">
-  <tr>
-    <th width="50%" align="center">Interface principal</th>
-    <th width="50%" align="center">Diálogos em português</th>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><img src="./assets/screenshots/01-interface-principal.png" alt="Lobby e menus em português" width="480" /></td>
-    <td width="50%" align="center"><img src="./assets/screenshots/02-dialogo.png" alt="Diálogo de Justia durante a história" width="480" /></td>
-  </tr>
-  <tr>
-    <th width="50%" align="center">Pacotes de história</th>
-    <th width="50%" align="center">Histórias Cotidianas</th>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><img src="./assets/screenshots/03-pacote-de-historia.png" alt="Descrição do Pacote de História Mist Man" width="480" /></td>
-    <td width="50%" align="center"><img src="./assets/screenshots/04-historias-cotidianas.png" alt="Lista de Histórias Cotidianas traduzidas" width="480" /></td>
-  </tr>
-  <tr>
-    <th width="50%" align="center">Crônicas</th>
-    <th width="50%" align="center">Glossário</th>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><img src="./assets/screenshots/05-cronicas.png" alt="Crônicas e linha do tempo do mundo" width="480" /></td>
-    <td width="50%" align="center"><img src="./assets/screenshots/06-glossario.png" alt="Glossário com explicações sobre o mundo do jogo" width="480" /></td>
-  </tr>
-  <tr>
-    <th width="50%" align="center">Loja e itens</th>
-    <th width="50%" align="center">Aplicativo atualizador</th>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><img src="./assets/screenshots/07-loja.png" alt="Loja com descrições e nomes de itens em português" width="480" /></td>
-    <td width="50%" align="center"><img src="./assets/screenshots/08-atualizador.png" alt="Atualizador com o mod 0.4.0 instalado" width="480" /></td>
-  </tr>
+<tr><th width="50%" align="center">Interface principal</th><th width="50%" align="center">Diálogos em português</th></tr>
+<tr><td width="50%" align="center"><a href="./assets/screenshots/pc-interface.png"><img src="./assets/screenshots/pc-interface.png" alt="Lobby e menus em português no PC" width="100%" /></a></td><td width="50%" align="center"><a href="./assets/screenshots/pc-dialogo.png"><img src="./assets/screenshots/pc-dialogo.png" alt="Diálogo de Justia em português no PC" width="100%" /></a></td></tr>
+<tr><th width="50%" align="center">Pacotes de história</th><th width="50%" align="center">Loja e itens</th></tr>
+<tr><td width="50%" align="center"><a href="./assets/screenshots/pc-historia.png"><img src="./assets/screenshots/pc-historia.png" alt="Pacote Mist Man em português no PC" width="100%" /></a></td><td width="50%" align="center"><a href="./assets/screenshots/pc-loja.png"><img src="./assets/screenshots/pc-loja.png" alt="Loja com itens em português no PC" width="100%" /></a></td></tr>
+</table>
+
+### Android
+
+<table width="100%">
+<tr><th width="50%" align="center">Interface principal</th><th width="50%" align="center">Pacotes de história</th></tr>
+<tr><td width="50%" align="center"><a href="./assets/screenshots/mobile-interface.png"><img src="./assets/screenshots/mobile-interface.png" alt="Lobby em português no Android" width="100%" /></a></td><td width="50%" align="center"><a href="./assets/screenshots/mobile-historia.png"><img src="./assets/screenshots/mobile-historia.png" alt="Pacote Mist Man em português no Android" width="100%" /></a></td></tr>
+<tr><th width="50%" align="center">Crônicas</th><th width="50%" align="center">Loja e itens</th></tr>
+<tr><td width="50%" align="center"><a href="./assets/screenshots/mobile-cronicas.png"><img src="./assets/screenshots/mobile-cronicas.png" alt="Crônicas em português no Android" width="100%" /></a></td><td width="50%" align="center"><a href="./assets/screenshots/mobile-loja.png"><img src="./assets/screenshots/mobile-loja.png" alt="Loja de Conteúdos em português no Android" width="100%" /></a></td></tr>
 </table>
 
 ## 07 / CÓDIGO E TRANSPARÊNCIA
 
-O repositório reúne o código do plugin e do atualizador, o catálogo publicado, as ferramentas e a documentação. A extração incremental identifica entradas novas e originais alterados por chave e hash, preservando traduções não afetadas.
+O repositório e o arquivo de fontes da Release reúnem o código, as ferramentas e as instruções de compilação dos aplicativos e da integração. Chaves privadas, dados de conta e arquivos proprietários completos do jogo não fazem parte dos fontes.
 
-O OpenAI Codex também auxilia na engenharia, automação, testes e documentação. Tradução direta por IA e verificações estruturais não equivalem a revisão humana integral. As decisões editoriais, os critérios de qualidade, a validação e a publicação permanecem sob responsabilidade do mantenedor. Consulte [Autoria e ferramentas](./docs/AUTORIA-E-FERRAMENTAS.md).
+Ferramentas de IA auxiliam a tradução, a revisão e o desenvolvimento sob direção do mantenedor. Essa assistência e os testes automatizados não equivalem a revisão humana integral de cada entrada. [Autoria e ferramentas](./docs/AUTORIA-E-FERRAMENTAS.md).
 
 ## 08 / SUPORTE E DIREITOS
 
-Para relatar um problema, use as [Issues](https://github.com/kacksdev/browndust2-ptbr/issues) e informe a versão do mod, a versão do jogo, a tela afetada e o resultado esperado. Em falhas de instalação, inclua os detalhes exibidos no aplicativo, removendo informações pessoais. Consulte o [guia de suporte](./SUPPORT.md).
+Relate problemas nas [Issues](https://github.com/kacksdev/browndust2-ptbr/issues). Informe a plataforma, as versões do mod/aplicativo e do jogo, os passos e a mensagem de **Detalhes**. Em problemas de tradução, inclua a tela e o texto observado. Remova informações pessoais antes de enviar registros. [Guia de suporte](./SUPPORT.md).
 
-O código original e as contribuições autorais seguem os termos de [LICENSE](./LICENSE) e dos [avisos de terceiros](./THIRD-PARTY-NOTICES.md). Brown Dust 2 e seus materiais pertencem aos respectivos titulares. O projeto é gratuito, independente e não oficial.
+O código original e as contribuições autorais seguem [LICENSE](./LICENSE) e os [avisos de terceiros](./THIRD-PARTY-NOTICES.md). Brown Dust 2 e seus materiais pertencem aos respectivos titulares. O projeto é gratuito, independente e não oficial.
 
 <p align="center"><code>KACKS / COMMUNITY TRANSLATION / BRASIL</code></p>

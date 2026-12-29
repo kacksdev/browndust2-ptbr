@@ -4,10 +4,12 @@ param(
     [Parameter(Mandatory)][string]$PayloadRoot,
     [Parameter(Mandatory)][string]$GameRoot,
     [Parameter(Mandatory)][string]$ModVersion,
-    [Parameter(Mandatory)][string]$OutputRoot
+    [Parameter(Mandatory)][string]$OutputRoot,
+    [string]$MinimumLauncherVersion = '0.3.2'
 )
 $ErrorActionPreference = 'Stop'
 $version = [Version]::Parse($ModVersion)
+$minimumLauncher = [Version]::Parse($MinimumLauncherVersion).ToString()
 $payload = (Resolve-Path -LiteralPath $PayloadRoot).Path
 $game = (Resolve-Path -LiteralPath $GameRoot).Path
 $output = [IO.Path]::GetFullPath($OutputRoot)
@@ -63,7 +65,7 @@ try {
     $writer = [IO.StreamWriter]::new($entry.Open(), $encoding)
     try { $writer.Write(($manifest | ConvertTo-Json -Depth 10)) } finally { $writer.Dispose() }
 } finally { $zip.Dispose() }
-$release = [ordered]@{ modVersion=$ModVersion; minimumLauncherVersion='0.2.0'; integrationProfile='bd2-mono-x64-source-bound-v1'; testedClientVersion=$clientVersion; url="https://github.com/kacksdev/browndust2-ptbr/releases/download/v$ModVersion/$([IO.Path]::GetFileName($zipPath))"; bytes=(Get-Item -LiteralPath $zipPath).Length; sha256=(Get-FileHash -LiteralPath $zipPath -Algorithm SHA256).Hash; compatibleClients=@($identity) }
+$release = [ordered]@{ modVersion=$ModVersion; minimumLauncherVersion=$minimumLauncher; integrationProfile='bd2-mono-x64-source-bound-v1'; testedClientVersion=$clientVersion; url="https://github.com/kacksdev/browndust2-ptbr/releases/download/v$ModVersion/$([IO.Path]::GetFileName($zipPath))"; bytes=(Get-Item -LiteralPath $zipPath).Length; sha256=(Get-FileHash -LiteralPath $zipPath -Algorithm SHA256).Hash; compatibleClients=@($identity) }
 if ($release.bytes -gt 512MB) { throw 'O arquivo excede o limite de download do atualizador.' }
 [IO.File]::WriteAllText((Join-Path $output 'release-candidate.json'), ($release | ConvertTo-Json -Depth 10), $encoding)
 [IO.File]::WriteAllText((Join-Path $output 'CANDIDATE-NOT-PUBLISHED.txt'), 'Este pacote ainda exige auditoria do catalogo, QA editorial autorizado e validacao no cliente real. Nao publicar este arquivo como feed antes desses gates.', $encoding)

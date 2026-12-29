@@ -1,0 +1,66 @@
+[
+  {
+    "file": "pc-interface.png",
+    "caption": "PC · Interface principal",
+    "source": "https://raw.githubusercontent.com/kacksdev/browndust2-ptbr/main/assets/screenshots/01-interface-principal.png",
+    "sha256": "85ee769c0f5c3527e2047c2a2aa064380c776ca3d7c354e393241f1d5658696f",
+    "editorialStage": "R1"
+  },
+  {
+    "file": "pc-dialogo.png",
+    "caption": "PC · Diálogos",
+    "source": "https://raw.githubusercontent.com/kacksdev/browndust2-ptbr/main/assets/screenshots/02-dialogo.png",
+    "sha256": "0b47971dd16ed2e489c2a20c0a659f322b45348a1d7af9bfbd80e992dafde20e",
+    "editorialStage": "R1"
+  },
+  {
+    "file": "pc-historia.png",
+    "caption": "PC · História",
+    "source": "https://raw.githubusercontent.com/kacksdev/browndust2-ptbr/main/assets/screenshots/03-pacote-de-historia.png",
+    "sha256": "09d78a69c51705e6787644b854838dbe2dbae44c6bc90d6bbef466050337a9b9",
+    "editorialStage": "R1"
+  },
+  {
+    "file": "pc-loja.png",
+    "caption": "PC · Loja e itens",
+    "source": "https://raw.githubusercontent.com/kacksdev/browndust2-ptbr/main/assets/screenshots/07-loja.png",
+    "sha256": "2179a40c405d2f0e9959ae4801acf3f67e082d13fa50b299bda18d9dbccbb2aa",
+    "editorialStage": "R1"
+  },
+  {
+    "file": "mobile-interface.png",
+    "caption": "Android · Interface principal",
+    "sourceArtifact": "captura Android fornecida para divulgação pelo projeto",
+    "sha256": "7f9cadb5fe0771cc1aa51aad209e0708d637cfc687542fb1a30f9bd40df1714f",
+    "editorialStage": "R2 + complemento 2.41.13",
+    "width": 2048,
+    "height": 922
+  },
+  {
+    "file": "mobile-historia.png",
+    "caption": "Android · Pacotes de história",
+    "sourceArtifact": "captura Android fornecida para divulgação pelo projeto",
+    "sha256": "ae315f7a5ac4b0dd8604e7ecf80325fa78b8b55b0df3f72bbd45c4755812066c",
+    "editorialStage": "R2 + complemento 2.41.13",
+    "width": 2048,
+    "height": 922
+  },
+  {
+    "file": "mobile-cronicas.png",
+    "caption": "Android · Crônicas",
+    "sourceArtifact": "captura Android fornecida para divulgação pelo projeto",
+    "sha256": "aeddbabf01322f5699bcaa18b574ecbde21cc39a22c8001cf5a9eda38cf5bfe8",
+    "editorialStage": "R2 + complemento 2.41.13",
+    "width": 2048,
+    "height": 922
+  },
+  {
+    "file": "mobile-loja.png",
+    "caption": "Android · Loja e itens",
+    "sourceArtifact": "captura Android fornecida para divulgação pelo projeto",
+    "sha256": "dda2baeca9fba3bcec9adf21135d419f0efb4ebd9fc854ea1a17de34f864eda3",
+    "editorialStage": "R2 + complemento 2.41.13",
+    "width": 2048,
+    "height": 922
+  }
+]

@@ -39,3 +39,9 @@ Os scripts históricos Build-Installer, Build-Release, Install-Local e Test-Inst
 `CatalogSourceAudit` confere os marcadores e o conteúdo dos pares registrados, testa sua recusa sem qualificação e recusa mutações de fonte/alvo e da retenção original. Essa auditoria não possui arquivos do jogo e informa explicitamente que não aprovou uma build física. O `RuntimeCatalogAudit` normal continua recusando os pares sem os arquivos locais qualificados; seu resultado positivo deve ser obtido no cliente declarado, separadamente. A CI não simula a posse desses arquivos nem remove essa proteção do plugin.
 
 Depois dos gates, publique os artefatos na Release, confira tamanho e SHA-256 por download e só então atualize `updates/stable.json`. Mantenha o README e a página do GameBanana permanentes; alterações específicas, cobertura e compatibilidade ficam na Release e no feed. O feed mantém a atualização do catálogo separada da atualização do aplicativo. O campo `launcher` informa versão, URL, tamanho e SHA-256 do executável. Cada pacote declara `integrationProfile`, versão mínima do aplicativo e a referência do cliente testado; a estrutura suportada é conferida antes da aplicação. Aplicativos antigos sem atualização própria podem exigir uma migração inicial.
+
+## Launcher Android
+
+Os fontes e instruções estão em [android-launcher/README.md](../android-launcher/README.md). O build usa JDK 17 e as versões de SDK/Gradle fixadas no projeto. Uma compilação própria deve usar sua chave; as chaves oficiais não são publicadas. Os próximos APKs oficiais preservam a assinatura de produção para manter dados e backups.
+
+Os pacotes Android dependem de arquivos de origem qualificados e são distribuídos separadamente na Release. O JSONL do PC não substitui esses pacotes. Após disponibilizar e conferir os assets públicos, ative também updates/android/stable.json.

@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "modVersion": "0.4.0",
-  "effectiveEntries": 271437,
+  "modVersion": "0.5.5",
+  "effectiveEntries": 275350,
   "statuses": {
-    "machine": 441,
-    "original_pending": 1,
+    "machine": 434,
+    "original_pending": 7,
     "protected_original": 449,
-    "reviewed": 270546
+    "reviewed": 274460
   },
   "protectedMusicKeys": 449,
   "duplicateKeys": 0,
   "invalidRecords": 0,
   "unicodeFailures": 0,
   "hashFailures": 0,
-  "retainedOriginalPending": 1,
+  "retainedOriginalPending": 7,
   "ready": true,
   "semanticReview": "Not certified by this structural audit",
   "runtimeMarkers": "Source content and refusal gates checked by CatalogSourceAudit; physical runtime proof is separate"

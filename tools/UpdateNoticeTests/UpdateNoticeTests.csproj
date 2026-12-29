@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net472</TargetFramework><LangVersion>latest</LangVersion></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../src/BD2PTBR.Plugin/BD2PTBR/UpdateNoticePolicy.cs" Link="UpdateNoticePolicy.cs" />
+    <Compile Include="../../installer/BD2PTBR.Installer/LauncherProtocol.cs" Link="LauncherProtocol.cs" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net472" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+</Project>
