@@ -8,7 +8,7 @@ Consulte a Release para os downloads e as bases compatíveis com cada versão da
 | Android | Cliente oficial da Google Play, arquitetura e arquivos correspondentes ao pacote | O launcher confere a identidade do jogo e os hashes de origem esperados; recusa arquivos desconhecidos. |
 | Acesso Android | Armazenamento comum quando disponível; Shizuku quando necessário | A configuração depende do sistema e do fabricante. Não há garantia universal baseada apenas no número do Android. |
 
-As bases, aparelhos, operações e limites efetivamente validados ficam nas notas
+As bases compatíveis e os limites conhecidos ficam nas notas
 da [Release atual](https://github.com/kacksdev/browndust2-ptbr/releases/latest).
 O marco de estreia para PC e Android está nas [notas da 0.5.5](./releases/0.5.5.md).
 
@@ -23,7 +23,7 @@ As capturas ilustram o projeto; o registro de origem acompanha a galeria.
 
 Os textos de abertura do Android, incluindo “Touch to Start” e avisos anteriores à entrada, continuam no original. O launcher abre o jogo oficial da Google Play.
 
-A correção de fontes foi conferida em menus, Histórias Cotidianas, Códice, Glossário e pesquisa. O mantenedor também confirmou acentos e caracteres especiais em aparelho físico.
+A correção de fontes foi conferida em menus, Histórias Cotidianas, Códice, Glossário e pesquisa. Acentos e caracteres especiais fazem parte dessa correção.
 
 ## Atualizações futuras
 
@@ -31,6 +31,6 @@ O projeto não promete compatibilidade automática com qualquer atualização do
 
 ## Desempenho
 
-O launcher Android é nativo, com fundo estático e sem animação contínua. Não precisa permanecer aberto para jogar. O teste em BlueStacks não substitui a medição no celular; não há alegação de custo zero nem de FPS garantido.
+O launcher Android é nativo, com fundo estático e sem animação contínua. Não precisa permanecer aberto para jogar. O desempenho depende do aparelho e do jogo; não há garantia de custo zero nem de FPS fixo.
 
 Os testes não representam todos os aparelhos ou versões do Android. Se encontrar um problema, consulte o suporte e informe cliente, Android e modelo do aparelho.
