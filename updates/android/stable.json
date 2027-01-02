@@ -3,6 +3,23 @@
   "platform": "android",
   "releases": [
     {
+      "modVersion": "0.6.0",
+      "minimumLauncherVersion": "0.3.7",
+      "clients": [
+        {
+          "versionName": "2.42.10",
+          "versionCode": 242010,
+          "signerSha256": "2d89fe51dae0e51ecd5ff50a5404c634d9651a44fcfb817fa1cc912cdf733832",
+          "abi": "arm64-v8a",
+          "backend": "il2cpp",
+          "integrationProfile": "android-sqlite-copy-v1"
+        }
+      ],
+      "url": "https://github.com/kacksdev/browndust2-ptbr/releases/download/v0.6.0/BD2PTBR-Android-0.6.0.zip",
+      "bytes": 125328295,
+      "sha256": "56b5779666d0ab08fc67411d5d1e3f655c274565787665175186b098b9ff3122"
+    },
+    {
       "modVersion": "0.5.5",
       "minimumLauncherVersion": "0.2.0",
       "clients": [
@@ -21,12 +38,28 @@
     }
   ],
   "launcher": {
-    "version": "0.2.8",
-    "versionCode": 20,
+    "version": "0.3.10",
+    "versionCode": 31,
     "packageName": "com.kacks.bd2ptbr",
     "signerSha256": "da709a7926902649902ddc93c9f628248f6f0c562e2bfa4bf581949df8298e3e",
-    "url": "https://github.com/kacksdev/browndust2-ptbr/releases/download/v0.5.5/BD2PTBR-Android.apk",
-    "bytes": 4096964,
-    "sha256": "d363049217479259b410d453928d816c0b0db7f358d4a623e7e7b0e5e72f3463"
-  }
+    "url": "https://github.com/kacksdev/browndust2-ptbr/releases/download/v0.6.0/BD2PTBR-Android.apk",
+    "bytes": 5007555,
+    "sha256": "db6f21f4e294cb83312ad6b68ff9ac1322020c2a0978a7b2425bb81b34e0ab9f"
+  },
+  "recoveries": [
+    {
+      "modVersion": "0.6.0",
+      "manifestSha256": "5ce9c0dfcd95245a6372a7fea4a79c4dd71c22e5902a4b522e07c1b02f5adef4",
+      "url": "https://github.com/kacksdev/browndust2-ptbr/releases/download/v0.6.0/BD2PTBR-Android-Recovery-0.6.0.zip",
+      "bytes": 109007019,
+      "sha256": "a2c63674d2d83960955f13238d6e8fb8a41c995674917bba6908e3eb008613a3"
+    },
+    {
+      "modVersion": "0.5.5",
+      "manifestSha256": "02a1649adc890b484b68ac08cced283e6ac0a48194f2dad7daa9242960906be8",
+      "url": "https://github.com/kacksdev/browndust2-ptbr/releases/download/v0.6.0/BD2PTBR-Android-Recovery-0.5.5.zip",
+      "bytes": 106416123,
+      "sha256": "0abda8857f551fec0591af56170f6344aa583708203f5fa22551f102e249bd73"
+    }
+  ]
 }

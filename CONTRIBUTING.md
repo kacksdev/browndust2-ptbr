@@ -1,29 +1,31 @@
-# Contribuição
+# Relatos e sugestões
 
-Relatos claros ajudam a tradução a melhorar sem exigir conhecimento técnico.
+Você pode ajudar a melhorar o Brown Dust 2 PT-BR relatando problemas pelas [Issues](https://github.com/kacksdev/browndust2-ptbr/issues). Não é necessário conhecer programação.
 
-## Você pode enviar
+## O que pode ser relatado
 
-- frase em inglês que deveria estar traduzida;
-- tradução literal, inadequada ao contexto ou com nome incorreto;
-- corte, sobreposição, caractere ausente ou formatação quebrada;
-- problema de instalação, atualização, remoção ou desempenho;
-- incompatibilidade observada após atualização do cliente;
-- melhoria objetiva na documentação ou no código.
+- Texto sem tradução, literal ou inadequado ao contexto.
+- Nome inconsistente, corte, sobreposição ou caractere ausente.
+- Problema de instalação, atualização, reparo, remoção ou desempenho.
+- Incompatibilidade após uma atualização oficial do jogo.
+- Sugestão objetiva para o funcionamento ou para a documentação.
 
-Use o formulário apropriado em **Issues** e informe a versão do mod e do jogo. Para texto em cena, inclua captura e contexto suficiente para entender quem fala e em qual história ou menu.
+Antes de abrir um relato, confira as Issues existentes e os limites descritos na [Release atual](https://github.com/kacksdev/browndust2-ptbr/releases/latest).
 
-## Não publique
+## Como fazer um relato útil
 
-- credenciais, tokens, saves ou dados pessoais;
-- arquivos proprietários do jogo;
-- links para cópias não autorizadas;
-- instruções de contorno de segurança, autenticação ou anticheat.
+Informe a plataforma, a versão do jogo, do mod e do launcher, os passos para reproduzir e o resultado esperado. Em problemas de tradução, inclua o texto observado e o contexto: personagem, história, menu ou situação. Uma captura pode ajudar.
+
+Em falhas de instalação, use as informações de **Detalhes** ou **Copiar resumo**. Confira o conteúdo e remova informações pessoais antes de enviar. [Guia de suporte](./SUPPORT.md).
 
 ## Pull requests
 
-Pull requests podem ser analisados, mas só entram na branch principal após revisão e aceite explícito do mantenedor. Preserve placeholders, tags, IDs, nomes funcionais e formatação do catálogo. Mudanças editoriais devem explicar o contexto da frase e a razão da escolha.
+**O projeto não aceita nem analisa pull requests, incluindo contribuições externas de código, tradução ou documentação.** Esse canal permanece desativado.
 
-## Conduta
+Envie correções sugeridas e relatos pelas Issues. A implementação e a integração das mudanças ficam a cargo do mantenedor.
 
-Seja direto, respeitoso e mantenha a discussão no projeto. Assédio, spam ou publicação de dados pessoais não serão aceitos.
+## Preserve a privacidade e os materiais do jogo
+
+Não publique senhas, tokens, dados de conta, saves, informações pessoais, arquivos proprietários completos do jogo ou links para cópias não autorizadas. Não envie instruções para contornar segurança, autenticação ou anticheat.
+
+Mantenha os relatos claros, respeitosos e relacionados ao projeto.

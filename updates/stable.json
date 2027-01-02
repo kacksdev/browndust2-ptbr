@@ -2,6 +2,38 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "modVersion": "0.6.0",
+      "minimumLauncherVersion": "0.4.10",
+      "integrationProfile": "bd2-mono-x64-source-bound-v1",
+      "testedClientVersion": "2.42.10",
+      "compatibleClients": [
+        {
+          "package": "20261224000",
+          "version": "2.42.10",
+          "files": [
+            {
+              "path": "BrownDust II.exe",
+              "bytes": 677512,
+              "sha256": "9CD4886275B0A59F13D12F7B6C2C9428E174BA6575FE4A29B4532AB3697BE34F"
+            },
+            {
+              "path": "BrownDust II_Data/Managed/Assembly-CSharp.dll",
+              "bytes": 55987200,
+              "sha256": "AF3112328CA1B13057A5F96CBD0102EB5E0318EB86D1F3C799BE510B44973B41"
+            },
+            {
+              "path": "BrownDust II_Data/globalgamemanagers",
+              "bytes": 1228924,
+              "sha256": "CC272B8F8D780C1EA4DAECC8919AD5C542FC0EE52B4042C81F675AEDE1ADD110"
+            }
+          ]
+        }
+      ],
+      "url": "https://github.com/kacksdev/browndust2-ptbr/releases/download/v0.6.0/BD2PTBR-payload-0.6.0.zip",
+      "bytes": 27803803,
+      "sha256": "9a974233a22f6132076b9063cfaeb92a15ab89bf978f678dfac96be01f218a0a"
+    },
+    {
       "modVersion": "0.5.5",
       "minimumLauncherVersion": "0.3.2",
       "integrationProfile": "bd2-mono-x64-source-bound-v1",
@@ -67,9 +99,9 @@
     }
   ],
   "launcher": {
-    "version": "0.3.2",
-    "url": "https://github.com/kacksdev/browndust2-ptbr/releases/download/v0.5.5/BD2PTBR.exe",
-    "bytes": 2400768,
-    "sha256": "afe2da83d04481ed79d0684c33138f3747397b3f608a19b0454ca49cfb61e4a2"
+    "version": "0.4.10",
+    "url": "https://github.com/kacksdev/browndust2-ptbr/releases/download/v0.6.0/BD2PTBR.exe",
+    "bytes": 2727424,
+    "sha256": "28a960d36c0799ece7acd6b92b553761b79273043c11a5e993841a5cc7db605d"
   }
 }

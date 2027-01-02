@@ -8,7 +8,7 @@ Baixe o launcher pela Release oficial do projeto. Atualize o jogo pela loja ou p
 
 1. Baixe **BD2PTBR.exe** na Release.
 2. Abra o aplicativo e confirme a pasta que contém `BrownDust II.exe`.
-3. Use **Buscar atualização**. O aplicativo conferirá o cliente e o pacote disponível.
+3. Aguarde a consulta automática. O aplicativo confere o cliente e mostra o pacote compatível disponível.
 4. Escolha **Instalar**, **Atualizar** ou **Reparar / Reinstalar** e confirme.
 5. Aguarde o resultado e abra o jogo normalmente pelo Starter oficial.
 
@@ -21,9 +21,13 @@ Baixe **BD2PTBR-Android.apk**. O aplicativo baixa a tradução compatível quand
 1. Instale o APK do launcher indicado na Release. Se o Android pedir, autorize a instalação por essa fonte confiável e confirme a instalação do aplicativo.
 2. Se aparecer **Preparar acesso**, siga o assistente. Ele mostra somente a próxima etapa necessária.
 3. Atualize o jogo oficial, termine seus downloads e feche-o, inclusive nos aplicativos recentes.
-4. No launcher, use **Buscar atualizações** e escolha **Instalar tradução**.
+4. Aguarde a consulta automática do launcher e escolha **Instalar tradução** quando o pacote compatível for oferecido.
 5. Confirme que o jogo está fechado, aguarde a conferência final e use **Abrir jogo oficial**.
 6. No jogo, selecione **Inglês** em Idioma do jogo. O idioma das vozes é independente.
+
+### Depois de atualizar o jogo
+
+Uma atualização oficial do jogo no Android pode substituir os arquivos traduzidos. Abra o launcher e reaplique a tradução quando houver um pacote compatível. Se ele informar que a compatibilidade ainda está pendente, aguarde. No PC, o plugin normalmente permanece separado dos dados atualizados; isso não garante compatibilidade com qualquer versão futura.
 
 ### Acesso no Android
 
@@ -48,6 +52,7 @@ O Android pode manter um processo do BD2 em segundo plano, mesmo sem janela nos 
 
 ## Atualizar depois
 
-Abra o mesmo launcher e use **Buscar atualizações**. Nenhuma tradução é baixada ou instalada sem confirmação. Se aparecer **Atualizar aplicativo**, aceite somente o pacote do próprio projeto; no Android, confirme também o instalador do sistema. Os backups e o estado são preservados numa atualização normal do aplicativo.
+Abra o mesmo launcher. A consulta é automática e a atualização compatível aparece quando estiver disponível. Nenhuma tradução é baixada ou instalada sem confirmação. Se aparecer **Atualizar aplicativo**, aceite somente o pacote do próprio projeto; no Android, confirme também o instalador do sistema. Os backups e o estado são preservados numa atualização normal do aplicativo.
 
 Não desinstale nem limpe os dados do launcher para atualizar: isso pode apagar os backups necessários para remover a tradução. [Recuperação](./RECUPERACAO.md).
+

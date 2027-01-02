@@ -1,6 +1,6 @@
 # Atualizações e notificações
 
-O launcher consulta o canal oficial do projeto e oferece somente pacotes compatíveis. Consultar atualizações não instala a tradução. A aplicação e a atualização do próprio launcher continuam exigindo confirmação.
+Ao abrir, o launcher consulta automaticamente o canal oficial do projeto e oferece somente pacotes compatíveis. Consultar atualizações não instala a tradução. A aplicação e a atualização do próprio launcher continuam exigindo confirmação.
 
 ## PC: aviso na tela inicial
 
@@ -14,7 +14,7 @@ Usuários de launchers antigos recebem esse recurso ao atualizar o próprio apli
 
 ## Android: opção nas notificações do sistema
 
-Abra **Ajuda → Notificações de atualização → Ativar**. A opção começa desativada. No Android 13 ou posterior, conceda a permissão de notificações quando o sistema pedir; se recusar, os avisos ficam desativados.
+Na primeira abertura, o launcher pergunta uma vez se você quer receber avisos de atualização. A escolha é opcional; preferências já salvas são preservadas. Para mudar depois, abra **Ajuda → Notificações de atualização**. No Android 13 ou posterior, conceda a permissão quando o sistema pedir. Se o Android estiver bloqueando os avisos, use o acesso aos ajustes nesse mesmo menu.
 
 O Android agenda consultas periódicas de metadados, com referência de seis horas e condições de rede/bateria. Esse horário não é garantido: economia de bateria, suspensão e restrições do sistema podem adiar a execução. Se o aplicativo for forçado a parar, abra-o novamente para permitir a retomada normal.
 
@@ -22,6 +22,11 @@ Os avisos são silenciosos e indicam somente traduções mais recentes compatív
 
 Use **Desativar** no mesmo menu para cancelar o agendamento. As configurações de notificações do Android também são respeitadas. Sem mod instalado ou com uma recuperação pendente, o serviço não anuncia uma nova instalação.
 
+## Depois de uma atualização oficial do jogo
+
+Uma atualização oficial do jogo no Android pode substituir os arquivos traduzidos. Abra o launcher e reaplique a tradução quando houver um pacote compatível. Se ele informar que a compatibilidade ainda está pendente, aguarde. No PC, o plugin normalmente permanece separado dos dados atualizados; isso não garante compatibilidade com qualquer versão futura.
+
 ## Quando a consulta falha
 
-A tradução e os backups são preservados. Confira a conexão e tente **Buscar atualizações** depois. Detalhes de versão e hashes ficam na Release, sem necessidade de procurar arquivos em páginas de terceiros.
+A tradução e os backups são preservados. Confira a conexão e reabra o launcher depois para uma nova consulta automática. Detalhes de versão e hashes ficam na Release, sem necessidade de procurar arquivos em páginas de terceiros.
+
