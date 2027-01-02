@@ -2,6 +2,10 @@
 
 As notas detalhadas de cada versão pública ficam na respectiva Release do GitHub. Este arquivo conserva os marcos principais.
 
+## 0.6.1: correção do launcher Windows
+
+Launcher Windows 0.4.11: corrige a identificação interna do aplicativo que podia bloquear a atualização para o catálogo 0.6.0. Textos e Android preservados. Veja as [instruções e notas da correção](https://github.com/kacksdev/browndust2-ptbr/releases/tag/v0.6.1).
+
 ## 0.5.5: Revisão 2, Android e novos launchers
 
 R2 e complemento da 2.41.13 integrados, primeiro launcher Android público com assistente Shizuku, fontes PT-BR, backups e atualização pelo aplicativo. Aviso de tradução nova no PC, notificações Android opcionais e novo ícone Glutti. Veja [notas, bases e limites](docs/releases/0.5.5.md).

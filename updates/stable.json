@@ -99,9 +99,9 @@
     }
   ],
   "launcher": {
-    "version": "0.4.10",
-    "url": "https://github.com/kacksdev/browndust2-ptbr/releases/download/v0.6.0/BD2PTBR.exe",
-    "bytes": 2727424,
-    "sha256": "28a960d36c0799ece7acd6b92b553761b79273043c11a5e993841a5cc7db605d"
+    "version": "0.4.11",
+    "url": "https://github.com/kacksdev/browndust2-ptbr/releases/download/v0.6.1/BD2PTBR.exe",
+    "bytes": 2082304,
+    "sha256": "4d0ecf427a135fa0c80fc1a1ecb9195e9e107ad4cfe2ed422bcbf2f810cce158"
   }
 }
